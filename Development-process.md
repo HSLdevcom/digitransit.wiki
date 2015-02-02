@@ -14,7 +14,9 @@ Period is divided into two weeks. The only difference between weeks is that Frid
 
 ## Kanban board and workflow
 
-[See Kanban board here](https://waffle.io/HSLdevcom/openjourneyplanner)
+[See our real Kanban board here](https://waffle.io/HSLdevcom/openjourneyplanner)
+
+![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/kanban.png)
 
 ### Backlog
 Backlog contains all upcoming work as features, stories, bugs, etc. In general, one work item is called "Backlog item". Backlog is prioritised so that work on top represent next upcoming work. Backlog is also divided into milestones. Milestones gather upcoming work into an entities which bring value to stakeholders. Backlog is groomed continuously so that large Backlog items are splitted into smaller ones.
