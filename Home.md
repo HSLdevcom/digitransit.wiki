@@ -1,5 +1,6 @@
 ### Development
+* [Product backlog & Kanban board](https://waffle.io/HSLdevcom/openjourneyplanner)
 * [Development process](development process)
-* [Product backlog](https://waffle.io/HSLdevcom/openjourneyplanner)
+
 
 
