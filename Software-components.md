@@ -1,5 +1,5 @@
 ## Open Journey planner
-UI for reitto
+UI for upcoming reittiopas.fi
 * https://github.com/HSLdevcom/openjourneyplanner
 
 ## Open Trip Planner
