@@ -1,7 +1,7 @@
 ### Backlog and Kanban board
 * [Open Journey Planner](https://waffle.io/HSLdevcom/openjourneyplanner)
 
-### Developement Team communication
+### Development Team communication
 * [Slack](https://hsldevcom.slack.com/) (private)
 
 ### Process
