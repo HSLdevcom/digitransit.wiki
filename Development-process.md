@@ -10,6 +10,8 @@ Period is divided into two weeks. The only difference between weeks is that Frid
 * Week1 Friday meeting will concentrate on demonstrating implemented features
 * Week2 Friday meeting will concentrate on visioning and grooming the backlog and seeing what functionality will be implemented next
 
+![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/meetings.png)
+
 ## Branching, backlog and milestones
 All code that we work on must reside under https://github.com/HSLdevcom. Repositories should be either:
 * Forks from other repositories (e.g. OpenTripPlanner)
