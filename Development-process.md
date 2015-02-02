@@ -30,11 +30,7 @@ Development team decides when is the proper time to design technical solution fo
 * Backlog item is split into tasks
 
 ### In Progress
-Each task is worked on by the development team. We try to use [GitHub tasks](https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments) as much as possible.
-
-Task not ready = No check
-
-Task ready = Check
+Each task is worked on by the development team. We try to use [GitHub tasks](https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments) as much as possible. Task not ready = No check, Task ready = Check.
 
 ### In Test
 Once all tasks are ready, new functionality will be deployed to test environment for testing and reviewing.
