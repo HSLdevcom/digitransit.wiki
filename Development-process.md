@@ -23,29 +23,26 @@ Backlog contains all upcoming work as features, stories, bugs, etc. In general, 
 
 ### Selected
 During planning meetings development team goes through top of the backlog with Product Owner (PO) one by one so that is has enough work for one week. PO explains each selected Backlog item so that the development team understands it.
-**Required:**
 * Development team must understand Backlog item from business perspective
 
 ### Designed
 Development team decides when is the proper time to design technical solution for a selected backlog item. When the time is right, development team splits backlog item to one or more tasks. Task can be anything development team sees necessary.
-**Required:**
 * Backlog item is split into tasks
 
 ### In Progress
 Each task is worked on by the development team. We try to use [GitHub tasks](https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments) as much as possible.
 
 Task not ready = No check
+
 Task ready = Check
 
 ### In Test
 Once all tasks are ready, new functionality will be deployed to test environment for testing and reviewing.
-**Required:**
 * Features can be tested by the development team and the Product owner
 * All code is committed to some branch and is available for review
 
 ### Reviewed
 Once new functionality is ready, someone else than original implementor will do review for it. In case of HSL controlled software component this "someone" is from the development team. If software component is not controlled by HSL, review is done when Github pull request is accepted. Once review is done and required fixes are done, new functionality is merged into correct git branch.
-**Required:**
 * Code & documentation adhere to coding standards.
 * Code is merged into original repository into correct branch
 
