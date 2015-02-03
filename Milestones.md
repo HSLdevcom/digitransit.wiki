@@ -1,5 +1,5 @@
 ## In progress
-* [Test environment](https://github.com/HSLdevcom/openjourneyplanner/milestones/Test%20environment%20ready) 
+* [Test environment](https://github.com/HSLdevcom/openjourneyplanner/milestones/Test%20environment) 
 * [Open Trip Planner improvements](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements)
 
 ## Planning
