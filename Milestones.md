@@ -6,8 +6,8 @@
 ### Planning
 * [Default Routing specification](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
 * Default Routing implementation (split)
-* Data input mapping
-* Basic UI
+* [Data input mapping](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Data%20input%20mapping)
+* Basic UI (split)
 
 ## 2015 Q2-Q4
 * Refined routing ("Tarkennettu reititys")
