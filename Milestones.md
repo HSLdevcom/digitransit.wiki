@@ -1,8 +1,9 @@
 ## 2015 Q1-Q2
+### In progress
 * [Test environment](https://github.com/HSLdevcom/openjourneyplanner/milestones/Test%20environment) 
 * [Open Trip Planner improvements](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements)
 
-## Planning
+### Planning
 * [Default Routing specification](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
 * Default Routing implementation (split)
 * Data input mapping
@@ -23,7 +24,7 @@
 * Routing management ui (way to switch weighs in routing?)
 * Distruption information
 
-## Much Later
+## 2016
 * Navigation
 * Ticket purchases
 * Production monitoring (API, realtime, etc.)
