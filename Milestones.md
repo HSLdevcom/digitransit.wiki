@@ -1,4 +1,4 @@
-## In progress
+## 2015 Q1-Q2
 * [Test environment](https://github.com/HSLdevcom/openjourneyplanner/milestones/Test%20environment) 
 * [Open Trip Planner improvements](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements)
 
@@ -7,7 +7,7 @@
 * Default Routing implementation (split)
 * Data input mapping
 
-## Later
+## 2015 Q2-Q4
 * Refined routing ("Tarkennettu reititys")
 * Personalization
 * Navigation etenemisen seuranta
