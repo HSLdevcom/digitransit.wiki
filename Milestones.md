@@ -7,16 +7,16 @@
 * [Default Routing specification](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
 * Default Routing implementation (split)
 * Data input mapping
+* Basic UI
 
 ## 2015 Q2-Q4
 * Refined routing ("Tarkennettu reititys")
 * Personalization
-* Navigation etenemisen seuranta
+* Navigation progress tracking
 * Navigation indoors
 * Navigation detailed instructions
 * Navigation rerouting
 * Navigation based on location pinned to vehicle
-* Basic UI
 * Simple navigation Demo
 * Realtime routing
 * Data quality monitoring
