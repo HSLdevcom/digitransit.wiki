@@ -3,4 +3,4 @@
 * [Open Trip Planner improvements](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements)
 
 ## Planning
-* Default Routing
+* [Default Routing specification](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
