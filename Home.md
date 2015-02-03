@@ -1,15 +1,13 @@
-## Backlog and Kanban board
-* [Backlog & Kanban board](https://waffle.io/HSLdevcom/openjourneyplanner)
-
-## Development Team communication
-* [Slack](https://hsldevcom.slack.com/) (private)
-
-## Process
-* [Development process](development process)
-
 ## Product
+* [Backlog & Kanban board](https://waffle.io/HSLdevcom/openjourneyplanner)
 * [Milestones](milestones) 
+
+## Architecture
 * [Software components](software components)
+
+## Process & development Team communication
+* [Development process](development process)
+* [Slack chatroom](https://hsldevcom.slack.com/) (private)
 
 ## Misc external links
 * [http://dev.hsl.fi/](http://dev.hsl.fi/)
