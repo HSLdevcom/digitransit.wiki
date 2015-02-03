@@ -10,10 +10,20 @@
 ## Later
 * Refined routing ("Tarkennettu reititys")
 * Personalization
-* Navigation (split)
+* Navigation etenemisen seuranta
+* Navigation indoors
+* Navigation detailed instructions
+* Navigation rerouting
+* Navigation based on location pinned to vehicle
 * Basic UI
 * Simple navigation Demo
 * Realtime routing
+* Data quality monitoring
+* Data management ui (start import, rollback to old data)
+* Routing management ui (way to switch weighs in routing?)
+* Distruption information
 
 ## Much Later
 * Navigation
+* Ticket purchases
+* Production monitoring (API, realtime, etc.)
