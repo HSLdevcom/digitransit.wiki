@@ -8,5 +8,6 @@
 * [Development process](development process)
 
 ## Product
+* [Milestones](milestones) 
 * [Software components](software components)
 
