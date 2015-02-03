@@ -1,5 +1,4 @@
-### Test environment ready ()
-* Hosted servers
+* [Test environment ready](https://github.com/HSLdevcom/openjourneyplanner/milestones/Test%20environment%20ready)
 * A Way to deploy software components 
 * Continuous integration
 
