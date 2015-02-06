@@ -4,10 +4,10 @@
 * [Open Trip Planner improvements](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements)
 
 ### Planning
-* [Default Routing specification](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
-* [Data input mapping](https://github.com/HSLdevcom/OpenJourneyPlanner/milestones/Data%20input%20mapping)
-* Default Routing implementation (split)
-* Basic UI (split)
+* [Default Routing specification - What parameters affect to default routing and how?](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
+* [Route data processing - Where data comes from, what if it contains errors?](https://github.com/HSLdevcom/OpenJourneyPlanner/milestones/Data%20input%20mapping)
+* Default Routing implementation
+* Basic UI Concept
 
 ## 2015 Q2-Q4
 * Refined routing ("Tarkennettu reititys")
