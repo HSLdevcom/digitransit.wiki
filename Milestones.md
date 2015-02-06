@@ -5,7 +5,7 @@
 
 ### Planning
 * [Default Routing specification - What parameters affect to default routing and how?](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
-* [Route data processing - Where data comes from, what if it contains errors?](https://github.com/HSLdevcom/OpenJourneyPlanner/milestones/Data%20input%20mapping)
+* [Route data processing - Where data comes from, what if it contains errors?](https://github.com/HSLdevcom/OpenJourneyPlanner/milestones/Route%20data%20processing)
 * Default Routing implementation
 * Basic UI Concept
 
