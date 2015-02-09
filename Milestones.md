@@ -10,7 +10,7 @@
 * Default Routing implementation
 * Basic UI Concept
 
-## 2015 Q2-Q4
+## 2015 Q3-Q4
 * Refined routing ("Tarkennettu reititys")
 * Personalization
 * Navigation progress tracking
