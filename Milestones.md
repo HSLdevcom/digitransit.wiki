@@ -9,6 +9,7 @@
 * [Route data processing - Where data comes from, what if it contains errors?](https://github.com/HSLdevcom/OpenJourneyPlanner-data/milestones/Route%20data%20processing)
 * Default Routing implementation
 * Basic UI Concept
+* [OTP improvements 2](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements%202)
 
 ## 2015 Q3-Q4
 * Refined routing ("Tarkennettu reititys")
