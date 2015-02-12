@@ -3,6 +3,7 @@
 * [Milestones](milestones) 
 
 ## Architecture
+* [Test environment](test environment)
 * [Software components](software components)
 
 ## Process & development Team communication
