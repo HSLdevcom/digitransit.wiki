@@ -1,7 +1,7 @@
 Test environment runs as Docker containers.
 
-# Open Trip Planner image
+## Open Trip Planner image
 
-# Route server image
+## Route server image
 
-# Runtime container linkin
+## Runtime container linkin
