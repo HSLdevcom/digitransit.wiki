@@ -6,7 +6,6 @@
 ### Planning
 * Enhance prototypes (routing, enhanced search, strip some content, stop page)
 * [Realtime improvements](https://github.com/HSLdevcom/navigator-server/milestones/Realtime%20improvements)
-
 * [Default Routing specification - What parameters affect to default routing and how?](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
 * [Route data processing - Where data comes from, what if it contains errors?](https://github.com/HSLdevcom/OpenJourneyPlanner-data/milestones/Route%20data%20processing)
 * Default Routing implementation
