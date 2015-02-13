@@ -31,3 +31,6 @@
   * HSL Now
   * m.reittiopas.fi
   * [Sujuvuusnavigaattori](https://github.com/okffi/sujuvuusnavigaattori/releases)
+
+Other interesting:
+* [Helsinki service map](http://dev.hel.fi/servicemap/)
