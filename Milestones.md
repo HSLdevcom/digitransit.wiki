@@ -4,7 +4,7 @@
 * [Open Trip Planner improvements](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements)
 
 ### Next
-* Enhance prototypes (routing, enhanced search, strip some content, stop page)
+* [Improved HSL Now](https://github.com/HSLdevcom/navigator-proto/milestones/Improved%20UI)
 * [Realtime improvements](https://github.com/HSLdevcom/navigator-server/milestones/Realtime%20improvements)
 * Basic UI Concept
 
