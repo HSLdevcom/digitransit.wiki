@@ -10,13 +10,13 @@ Period is divided into two weeks. The only difference between weeks is that Frid
 * Week1 Friday meeting will concentrate on demonstrating implemented features
 * Week2 Friday meeting will concentrate on visioning and grooming the backlog and seeing what functionality will be implemented next
 
-![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/meetings.png)
+![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/process/meetings.png)
 
 ## Kanban board and workflow
 
 [See our real Kanban board here](https://waffle.io/HSLdevcom/openjourneyplanner)
 
-![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/kanban.png)
+![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/process/kanban.png)
 
 ### Backlog
 Backlog contains all upcoming work as features, stories, bugs, etc. In general, one work item is called "Backlog item". Backlog is prioritised so that work on top represent next upcoming work. Backlog is also divided into milestones. Milestones gather upcoming work into an entities which bring value to stakeholders. Backlog is groomed continuously so that large Backlog items are splitted into smaller ones.
@@ -57,7 +57,7 @@ Forks from projects that are not controlled by us are done for two reasons:
 * It enables us to use our own issue management for every software component
 * If we must, we can deploy new versions even when our pull requests are not accepted to upstream repositories
 
-![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/forks-and-backlog.png)
+![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/process/forks-and-backlog.png)
 
 ## Keeping 3rd party repositories in sync
 It is high priority to keep our version of forks in sync with original repository. This means:
@@ -71,4 +71,4 @@ Basically, visioning and planning meetings concentrate on the beginning of the K
 * Daily: What is currently being worked on
 * Review: What has happened during last two weeks
 
-![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/meeting-agenda.png)
+![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/process/meeting-agenda.png)
