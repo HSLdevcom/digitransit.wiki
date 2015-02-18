@@ -7,7 +7,8 @@
 * [Improved HSL Now](https://github.com/HSLdevcom/navigator-proto/milestones/Improved%20UI)
 * [Realtime improvements](https://github.com/HSLdevcom/navigator-server/milestones/Realtime%20improvements)
 * Basic UI Concept
-* [Route data processing - Where data comes from, what if it contains errors?](https://github.com/HSLdevcom/OpenJourneyPlanner-data/milestones/Route%20data%20processing)
+* [Improvements for pedestrians](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Improvements%20for%20pedestrians)
+
 ### Planning
 * [Route data processing - Where data comes from, what if it contains errors?](https://github.com/HSLdevcom/OpenJourneyPlanner-data/milestones/Route%20data%20processing)
 * [Default Routing specification - What parameters affect to default routing and how?](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
