@@ -10,7 +10,7 @@
 * Route map
   * Schematic, static: [HSL trunk routes](http://dev.hsl.fi/doc/HSL_Runkolinjakartta_2020.pdf)
   * Schematic, static: [Metro and trams](https://www.hsl.fi/reitit-ja-aikataulut/metron-ja-raitiovaunujen-reittikartat)
-  * Vector maps [http://tile3.kartat.kapsi.fi/demo/mapbox/hsl.html](http://tile3.kartat.kapsi.fi/demo/mapbox/hsl.html)
+  * [Vector map](http://tile3.kartat.kapsi.fi/demo/mapbox/hsl.html)
   * Personalised: "Tulevaisuuden reittiopas"
 * Terminal/stop map
   * Static: [Terminals](https://www.hsl.fi/reitit-ja-aikataulut/terminaalit-ja-lahtolaiturit)
