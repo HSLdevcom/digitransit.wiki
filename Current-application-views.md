@@ -6,9 +6,11 @@
 * Refining routing parameters
 * Viewing a routing result
   * [HSL Navigator sketch](https://github.com/HSLdevcom/hsl-navigator/wiki/UI-sketches-for-2013-Q3-release)
+  * [Helsingin palvelukartta](http://dev.hel.fi/servicemap/)
 * Route map
   * Schematic, static: [HSL trunk routes](http://dev.hsl.fi/doc/HSL_Runkolinjakartta_2020.pdf)
   * Schematic, static: [Metro and trams](https://www.hsl.fi/reitit-ja-aikataulut/metron-ja-raitiovaunujen-reittikartat)
+  * Vector maps [http://tile3.kartat.kapsi.fi/demo/mapbox/hsl.html](http://tile3.kartat.kapsi.fi/demo/mapbox/hsl.html)
   * Personalised: "Tulevaisuuden reittiopas"
 * Terminal/stop map
   * Static: [Terminals](https://www.hsl.fi/reitit-ja-aikataulut/terminaalit-ja-lahtolaiturit)
