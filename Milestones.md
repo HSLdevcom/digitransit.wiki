@@ -83,7 +83,7 @@
   - Re-routing during the trip
   - Pinning user's location to vehicle
   - Static time table pages
-  - Changing conditions during navigation
-  - Linkitys hintatietoihin ja maksamiseen
-- API hallinta
-- Vanhojen rajapintojen tulkkaus (Ei hajoteta nykyisiä sovelluksia)
+  - Consider changing conditions during navigation
+  - Links to pricing and payments
+- API management
+- Interpreting old API calls to new API (so that we won't break existing apps)
