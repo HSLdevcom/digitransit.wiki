@@ -11,25 +11,25 @@
 - Development process design :white_check_mark:
 - Initial requirement analysis :black_nib:
 - Route data
-  - Reittidatan sisäänluku useasta lähteestä (Kaupungit, HSL, Liikennevirasto, ym.) :black_nib:
-  - Reittidatan hallinta- ja koostamiskäyttöliittymä 
-  - Reittidatan validointi, palautteenanto lähdejärjestelmälle
+  - Route data inbound from multiple sources (Cities, HSL, Liikennevirasto, etc.) :black_nib:
+  - Route data management and administration UI
+  - Route data validation, and feedback for source systems
 - Geocoding
   - Geocoding architecture design
   - Nationwide Geocoding API
   - Nationwide POI-search API
 - Map
-  - Map data Karttadatan sisäänluku (Open Street Map aineisto)
-  - Maanlaajuinen karttapohja
-  - Karttatyylit
-- Reaaliaikadata
-  - Reaaliaikadatan sisäänluku (Tampereen joukkoliikenne, Helmi-, HSL live- ja junat-kartalla -palvelusta)
-  - Reaaliaika-rajapinta
+  - Map data inbound (Open Street Map data)
+  - Nationwide base map layer
+  - Map styles
+- Real-time data
+  - Real-time data inbound (Tampereen joukkoliikenne, Helmi-, HSL live- ja junat-kartalla -services)
+  - Real-time API
 - Routing
   - Routing API
-  - Reititys reittidatan pohjalta
-  - Reititys reaaliaikadatan pohjalta
-  - Multimodaalisuus (Bussit, junat, raitiovaunut, metrot, lentoliikenne, lauttaliikenne, pyöräily, kävely, autot)
+  - Routing based on route data
+  - Routing based on real-time data
+  - Multimodality (Busses, trains, trams, metros, flights, ferries, biking, walking, cars)
 - Journey planner UI
   - UI prototypes (HSL-now, Navigator-proto) :black_nib:
   - UI concept :black_nib:
@@ -39,7 +39,7 @@
 - Communication
 - Environments
   - Test enviroment :black_nib:
-  - Konfiguration management :black_nib:
+  - Configuration management :black_nib:
   - Testing tools
 
 ## Period 2 (1st Sep 2015 – 28th Feb 2016)
