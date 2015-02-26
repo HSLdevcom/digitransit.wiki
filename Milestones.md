@@ -1,36 +1,76 @@
-## 2015 Q1-Q2
-### In progress
-* [Test environment](https://github.com/HSLdevcom/openjourneyplanner-deploy/milestones/Test%20environment) 
-* [Open Trip Planner improvements](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements)
+Period 1 (1st Jan 2015 – 31st Aug 2015)
+ALPHA
+* Development process design
+* Initial requirement analysis
+* Route data
+** Reittidatan sisäänluku useasta lähteestä (Kaupungit, HSL, Liikennevirasto, ym.)
+** Reittidatan hallinta- ja koostamiskäyttöliittymä 
+** Reittidatan validointi, palautteenanto lähdejärjestelmälle
+* Geocoding
+** Suomenlaajuinen Geokoodaus
+** Suomenlaajuinen POI-haku
+* Map
+** Karttadatan sisäänluku (Open Street Map aineisto)
+** Maanlaajuinen karttapohja
+** Karttatyylit
+* Reaaliaikadata
+** Reaaliaikadatan sisäänluku (Tampereen joukkoliikenne, Helmi-, HSL live- ja junat-kartalla -palvelusta)
+** Reaaliaika-rajapinta
+* Routing
+** Reititys-rajapinta
+** Reititys reittidatan pohjalta
+** Reititys reaaliaikadatan pohjalta
+** Multimodaalisuus (Bussit, junat, raitiovaunut, metrot, lentoliikenne, lauttaliikenne, pyöräily, kävely, autot)
+* Reittiopas käyttöliittymä
+** Käyttöliittymän prototyypit (HSL-now, Navigator-proto)
+** Käyttöliittymän konsepti 
+** Käyttöliittymän arkkitehtuurisuunnittelu
+** Käyttöliittymän komponentit
+** Käyttöliittymän ensimmäinen versio (HSL visun pohjalta)
+* Kommunikointi
+* Ympäristöt
+** Testiympäristö
+** Julkaisuautomaatio
+** Testauksen työkalut
 
-### Next
-* [Improved HSL Now](https://github.com/HSLdevcom/navigator-proto/milestones/Improved%20UI)
-* [Realtime improvements](https://github.com/HSLdevcom/navigator-server/milestones/Realtime%20improvements)
-* Basic UI Concept
-* [Improvements for pedestrians](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Improvements%20for%20pedestrians)
+Period 2 (1st Sep 2015 – 28th Feb 2016)
+BETA
+• Reittidata
+o Reittidatan hallinnan parannus
+• Reaaliaikadata
+o Reaaliaika-rajapintojen korvaaminen LIJ-rajapinnalla
+• Reititys
+o Reaaliaikareitityksen parannus
+o Reititysalgoritmien parannus
+o Reititykseen vaikuttavien painokertoimien täsmennys
+o Tarkemmat kävelyohjeet (mm. terminaaleissa)
+• Reittiopas käyttöliittymä
+o Käyttäjän profiili
+o Tarkennetun haun parannus käyttäjän valintojen perusteella
+o Tarkennettu reititys käyttäjän profiilin perusteella
+o Terminaalikarttojen integrointi
+o Poikkeusinfo (push notifikaatiot)
+o Kävelynavigointi
+o Kertakirjautumisvalmius
+o Käyttöliittymäleijukkeet kolmansille osapuolille
+• Liityntäpysäköinnin tarpeet 
+• Kommunikointi
+o Nykyisen reittioppaan rajapinnan muutoksista informointi kehittäjäyhteisölle
+• Ympäristöt
+o Testiympäristön avaus kolmansille osapuolille
+o Tuotantoympäristö
 
-### Planning
-* [Route data processing - Where data comes from, what if it contains errors?](https://github.com/HSLdevcom/OpenJourneyPlanner-data/milestones/Route%20data%20processing)
-* [Default Routing specification - What parameters affect to default routing and how?](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
-* Default Routing implementation
-* [OTP improvements 2](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements%202)
-
-## 2015 Q3-Q4
-* Refined routing ("Tarkennettu reititys")
-* Personalization
-* Navigation progress tracking
-* Navigation indoors
-* Navigation detailed instructions
-* Navigation rerouting
-* Navigation based on location pinned to vehicle
-* Simple navigation Demo
-* Realtime routing
-* Data quality monitoring
-* Data management ui (start import, rollback to old data)
-* Routing management ui (way to switch weighs in routing?)
-* Distruption information
-
-## 2016
-* Navigation
-* Ticket purchases
-* Production monitoring (API, realtime, etc.)
+Period 3 (1st Mar 2016 – 31st Aug .2016)
+RELEASE 1 
+• Reittidata
+o Reittidatan hallinnan parannus
+• Reititys
+o Reaaliaikareitityksen parannus
+• Reittiopas käyttöliittymä
+o Uudelleenreititys kesken matkaa
+o Käyttäjän sijainnin kiinnittäminen ajoneuvoon
+o Staattisen aikataulusivut
+o Muuttuvien olosuhteiden huomiointi navigoinnissa
+o Linkitys hintatietoihin ja maksamiseen
+• API hallinta
+• Vanhojen rajapintojen tulkkaus (Ei hajoteta nykyisiä sovelluksia)
