@@ -1,5 +1,8 @@
 Period 1 (1st Jan 2015 – 31st Aug 2015)
-*ALPHA*
+
+***
+
+**ALPHA**
 
 - Development process design
 - Initial requirement analysis
