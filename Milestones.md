@@ -8,7 +8,7 @@
 ***
 
 - Development process design :white_check_mark:
-- Initial requirement analysis :black_nib:
+- Initial requirement analysis :point_left:
 - Route data
   - Route data inbound from multiple sources (Cities, HSL, Liikennevirasto, etc.) :black_nib:
   - Route data management and administration UI
