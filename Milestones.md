@@ -1,9 +1,9 @@
 Period 1 (1st Jan 2015 – 31st Aug 2015)
 
-**ALPHA**
+**Alpha**
 ***
 
-- Development process design :small_red_triangle:
+- Development process design :white_check_mark:
 - Initial requirement analysis
 - Route data
   - Reittidatan sisäänluku useasta lähteestä (Kaupungit, HSL, Liikennevirasto, ym.)
@@ -37,7 +37,10 @@ Period 1 (1st Jan 2015 – 31st Aug 2015)
   - Testauksen työkalut
 
 Period 2 (1st Sep 2015 – 28th Feb 2016)
-BETA
+
+**Beta**
+***
+
 - Reittidata
   - Reittidatan hallinnan parannus
 - Reaaliaikadata
@@ -64,7 +67,10 @@ BETA
   - Tuotantoympäristö
 
 Period 3 (1st Mar 2016 – 31st Aug .2016)
-RELEASE 1 
+
+**Release 1**
+***
+
 - Reittidata
   - Reittidatan hallinnan parannus
 - Reititys
