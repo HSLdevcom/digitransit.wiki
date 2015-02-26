@@ -37,6 +37,7 @@
   - UI components
   - UI first version (Based on HSL theme)
 - Communication
+- User feedback process
 - Environments
   - Test enviroment :black_nib:
   - Configuration management :black_nib:
@@ -47,21 +48,21 @@
 **Beta**
 ***
 
-- Reittidata
-  - Reittidatan hallinnan parannus
-- Reaaliaikadata
-  - Reaaliaika-rajapintojen korvaaminen LIJ-rajapinnalla
-- Reititys
-  - Reaaliaikareitityksen parannus
-  - Reititysalgoritmien parannus
-  - Reititykseen vaikuttavien painokertoimien täsmennys
-  - Tarkemmat kävelyohjeet (mm. terminaaleissa)
-- Reittiopas käyttöliittymä
-  - Käyttäjän profiili
-  - Tarkennetun haun parannus käyttäjän valintojen perusteella
-  - Tarkennettu reititys käyttäjän profiilin perusteella
-  - Terminaalikarttojen integrointi
-  - Poikkeusinfo (push notifikaatiot)
+- Route data
+  - Route data management improvements
+- Real-time data
+  - Real-time API replaced by LIJ-API
+- Routing
+  - Real-time routing improvements
+  - Routing algorithm improvements
+  - Setting Routing attribute weighs
+  - Betterwalking directions (e.g. inside terminals)
+- Journey planner UI
+  - User profile
+  - Refined routing based on user's selections 
+  - Refined routing based on user's profile
+  - Integration of terminal maps
+  - Disruption info (push notifications)
   - Kävelynavigointi
   - Kertakirjautumisvalmius
   - Käyttöliittymäleijukkeet kolmansille osapuolille
