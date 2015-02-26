@@ -1,12 +1,16 @@
-Period 1 (1st Jan 2015 – 31st Aug 2015)
+## Legend
+:black_nib: = Work in progress
+:white_check_mark: = Done
+
+## Period 1 (1st Jan 2015 – 31st Aug 2015)
 
 **Alpha**
 ***
 
 - Development process design :white_check_mark:
-- Initial requirement analysis
+- Initial requirement analysis :black_nib:
 - Route data
-  - Reittidatan sisäänluku useasta lähteestä (Kaupungit, HSL, Liikennevirasto, ym.)
+  - Reittidatan sisäänluku useasta lähteestä (Kaupungit, HSL, Liikennevirasto, ym.) :black_nib:
   - Reittidatan hallinta- ja koostamiskäyttöliittymä 
   - Reittidatan validointi, palautteenanto lähdejärjestelmälle
 - Geocoding
@@ -25,8 +29,8 @@ Period 1 (1st Jan 2015 – 31st Aug 2015)
   - Reititys reaaliaikadatan pohjalta
   - Multimodaalisuus (Bussit, junat, raitiovaunut, metrot, lentoliikenne, lauttaliikenne, pyöräily, kävely, autot)
 - Reittiopas käyttöliittymä
-  - Käyttöliittymän prototyypit (HSL-now, Navigator-proto)
-  - Käyttöliittymän konsepti 
+  - Käyttöliittymän prototyypit (HSL-now, Navigator-proto) :black_nib:
+  - Käyttöliittymän konsepti :black_nib:
 - Käyttöliittymän arkkitehtuurisuunnittelu
   - Käyttöliittymän komponentit
 - Käyttöliittymän ensimmäinen versio (HSL visun pohjalta)
@@ -36,7 +40,7 @@ Period 1 (1st Jan 2015 – 31st Aug 2015)
   - Julkaisuautomaatio
   - Testauksen työkalut
 
-Period 2 (1st Sep 2015 – 28th Feb 2016)
+## Period 2 (1st Sep 2015 – 28th Feb 2016)
 
 **Beta**
 ***
@@ -66,7 +70,7 @@ Period 2 (1st Sep 2015 – 28th Feb 2016)
   - Testiympäristön avaus kolmansille osapuolille
   - Tuotantoympäristö
 
-Period 3 (1st Mar 2016 – 31st Aug .2016)
+## Period 3 (1st Mar 2016 – 31st Aug .2016)
 
 **Release 1**
 ***
