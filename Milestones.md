@@ -1,5 +1,6 @@
 ## Legend
 :black_nib: = Work in progress
+
 :white_check_mark: = Done
 
 ## Period 1 (1st Jan 2015 – 31st Aug 2015)
