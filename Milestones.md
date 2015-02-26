@@ -3,9 +3,8 @@
 
 :white_check_mark: = Done
 
-## Period 1 (1st Jan 2015 – 31st Aug 2015)
+## ALPHA (1st Jan 2015 – 31st Aug 2015)
 
-**Alpha**
 ***
 
 - Development process design :white_check_mark:
@@ -43,9 +42,8 @@
   - Configuration management :black_nib:
   - Testing tools
 
-## Period 2 (1st Sep 2015 – 28th Feb 2016)
+## BETA (1st Sep 2015 – 28th Feb 2016)
 
-**Beta**
 ***
 
 - Route data
@@ -63,30 +61,29 @@
   - Refined routing based on user's profile
   - Integration of terminal maps
   - Disruption info (push notifications)
-  - Kävelynavigointi
-  - Kertakirjautumisvalmius
-  - Käyttöliittymäleijukkeet kolmansille osapuolille
-- Liityntäpysäköinnin tarpeet 
-- Kommunikointi
-  - Nykyisen reittioppaan rajapinnan muutoksista informointi kehittäjäyhteisölle
-- Ympäristöt
-  - Testiympäristön avaus kolmansille osapuolille
-  - Tuotantoympäristö
+  - Walking navigation
+  - SSO 
+  - UI widgets for 3rd parties
+- Park and ride needs
+- Communication
+  - Informing about API changes to community developers
+- Environments
+  - Test enviroment for 3rd parties
+  - Production environment
 
-## Period 3 (1st Mar 2016 – 31st Aug .2016)
+## Release (1st Mar 2016 – 31st Aug 2016)
 
-**Release 1**
 ***
 
-- Reittidata
-  - Reittidatan hallinnan parannus
-- Reititys
-  - Reaaliaikareitityksen parannus
-- Reittiopas käyttöliittymä
-  - Uudelleenreititys kesken matkaa
-  - Käyttäjän sijainnin kiinnittäminen ajoneuvoon
-  - Staattisen aikataulusivut
-  - Muuttuvien olosuhteiden huomiointi navigoinnissa
+- Route data
+  - Route data management improvements
+- Routing
+  - Real-time routing improvements
+- Journey planner UI
+  - Re-routing during the trip
+  - Pinning user's location to vehicle
+  - Static time table pages
+  - Changing conditions during navigation
   - Linkitys hintatietoihin ja maksamiseen
 - API hallinta
 - Vanhojen rajapintojen tulkkaus (Ei hajoteta nykyisiä sovelluksia)
