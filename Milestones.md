@@ -1,12 +1,13 @@
 Period 1 (1st Jan 2015 – 31st Aug 2015)
-ALPHA
-* Development process design
-* Initial requirement analysis
-* Route data
-** Reittidatan sisäänluku useasta lähteestä (Kaupungit, HSL, Liikennevirasto, ym.)
-** Reittidatan hallinta- ja koostamiskäyttöliittymä 
-** Reittidatan validointi, palautteenanto lähdejärjestelmälle
-* Geocoding
+*ALPHA*
+
+- Development process design
+- Initial requirement analysis
+- Route data
+  - Reittidatan sisäänluku useasta lähteestä (Kaupungit, HSL, Liikennevirasto, ym.)
+  - Reittidatan hallinta- ja koostamiskäyttöliittymä 
+  - Reittidatan validointi, palautteenanto lähdejärjestelmälle
+- Geocoding
 ** Suomenlaajuinen Geokoodaus
 ** Suomenlaajuinen POI-haku
 * Map
