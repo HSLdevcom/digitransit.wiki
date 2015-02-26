@@ -15,31 +15,32 @@
   - Reittidatan hallinta- ja koostamiskäyttöliittymä 
   - Reittidatan validointi, palautteenanto lähdejärjestelmälle
 - Geocoding
-  - Suomenlaajuinen Geokoodaus
-  - Suomenlaajuinen POI-haku
+  - Geocoding architecture design
+  - Nationwide Geocoding API
+  - Nationwide POI-search API
 - Map
-  - Karttadatan sisäänluku (Open Street Map aineisto)
+  - Map data Karttadatan sisäänluku (Open Street Map aineisto)
   - Maanlaajuinen karttapohja
   - Karttatyylit
 - Reaaliaikadata
   - Reaaliaikadatan sisäänluku (Tampereen joukkoliikenne, Helmi-, HSL live- ja junat-kartalla -palvelusta)
   - Reaaliaika-rajapinta
 - Routing
-  - Reititys-rajapinta
+  - Routing API
   - Reititys reittidatan pohjalta
   - Reititys reaaliaikadatan pohjalta
   - Multimodaalisuus (Bussit, junat, raitiovaunut, metrot, lentoliikenne, lauttaliikenne, pyöräily, kävely, autot)
-- Reittiopas käyttöliittymä
-  - Käyttöliittymän prototyypit (HSL-now, Navigator-proto) :black_nib:
-  - Käyttöliittymän konsepti :black_nib:
-- Käyttöliittymän arkkitehtuurisuunnittelu
-  - Käyttöliittymän komponentit
-- Käyttöliittymän ensimmäinen versio (HSL visun pohjalta)
-- Kommunikointi
-- Ympäristöt
-  - Testiympäristö
-  - Julkaisuautomaatio
-  - Testauksen työkalut
+- Journey planner UI
+  - UI prototypes (HSL-now, Navigator-proto) :black_nib:
+  - UI concept :black_nib:
+  - UI architecture design
+  - UI components
+  - UI first version (Based on HSL theme)
+- Communication
+- Environments
+  - Test enviroment :black_nib:
+  - Konfiguration management :black_nib:
+  - Testing tools
 
 ## Period 2 (1st Sep 2015 – 28th Feb 2016)
 
