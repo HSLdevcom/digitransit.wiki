@@ -1,5 +1,5 @@
 ## Legend
-:black_nib: = Work in progress
+:point_left: = Work in progress
 
 :white_check_mark: = Done
 
@@ -10,7 +10,7 @@
 - Development process design :white_check_mark:
 - Initial requirement analysis :point_left:
 - Route data
-  - Route data inbound from multiple sources (Cities, HSL, Liikennevirasto, etc.) :black_nib:
+  - Route data inbound from multiple sources (Cities, HSL, Liikennevirasto, etc.) :point_left:
   - Route data management and administration UI
   - Route data validation, and feedback for source systems
 - Geocoding
@@ -30,16 +30,16 @@
   - Routing based on real-time data
   - Multimodality (Busses, trains, trams, metros, flights, ferries, biking, walking, cars)
 - Journey planner UI
-  - UI prototypes (HSL-now, Navigator-proto) :black_nib:
-  - UI concept :black_nib:
+  - UI prototypes (HSL-now, Navigator-proto) :point_left:
+  - UI concept :point_left:
   - UI architecture design
   - UI components
   - UI first version (Based on HSL theme)
 - Communication
 - User feedback process
 - Environments
-  - Test enviroment :black_nib:
-  - Configuration management :black_nib:
+  - Test enviroment :point_left:
+  - Configuration management :point_left:
   - Testing tools
 
 ## BETA (1st Sep 2015 – 28th Feb 2016)
