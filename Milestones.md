@@ -9,15 +9,25 @@
 
 - Development process design :white_check_mark:
 - Initial requirement analysis :point_left:
-- Route data
+- Journey planner UI :point_left:
+  - UI prototypes (HSL-now, Navigator-proto) :point_left:
+  - UI concept :point_left:
+  - UI architecture design
+  - UI components
+  - UI first version (Based on HSL theme)
+- Environments :point_left:
+  - Test enviroment :point_left:
+  - Configuration management :point_left:
+  - Testing tools
+- Geocoding :point_left:
+  - Geocoding architecture design :point_left:
+  - Nationwide Geocoding API
+  - Nationwide POI-search API
+- Route data :point_left:
   - Route data inbound from multiple sources (Cities, HSL, Liikennevirasto, etc.) :point_left:
   - Route data management and administration UI
   - Route data validation, and feedback for source systems
   - Bicycling height data
-- Geocoding
-  - Geocoding architecture design
-  - Nationwide Geocoding API
-  - Nationwide POI-search API
 - Map
   - Map data inbound (Open Street Map data)
   - Nationwide base map layer
@@ -30,18 +40,8 @@
   - Routing based on route data
   - Routing based on real-time data
   - Multimodality (Busses, trains, trams, metros, flights, ferries, biking, walking, cars)
-- Journey planner UI
-  - UI prototypes (HSL-now, Navigator-proto) :point_left:
-  - UI concept :point_left:
-  - UI architecture design
-  - UI components
-  - UI first version (Based on HSL theme)
 - Communication
 - User feedback process
-- Environments
-  - Test enviroment :point_left:
-  - Configuration management :point_left:
-  - Testing tools
 
 ## BETA (1st Sep 2015 – 28th Feb 2016)
 
