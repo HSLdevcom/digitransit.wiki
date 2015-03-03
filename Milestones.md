@@ -13,6 +13,7 @@
   - Route data inbound from multiple sources (Cities, HSL, Liikennevirasto, etc.) :point_left:
   - Route data management and administration UI
   - Route data validation, and feedback for source systems
+  - Bicycling height data
 - Geocoding
   - Geocoding architecture design
   - Nationwide Geocoding API
