@@ -23,15 +23,15 @@
   - Geocoding architecture design :point_left:
   - Nationwide Geocoding API
   - Nationwide POI-search API
+- Map
+  - Map data inbound (Open Street Map data)
+  - Nationwide base map layer
+  - Map styles
 - Route data :point_left:
   - Route data inbound from multiple sources (Cities, HSL, Liikennevirasto, etc.) :point_left:
   - Route data management and administration UI
   - Route data validation, and feedback for source systems
   - Bicycling height data
-- Map
-  - Map data inbound (Open Street Map data)
-  - Nationwide base map layer
-  - Map styles
 - Real-time data
   - Real-time data inbound (Tampereen joukkoliikenne, Helmi-, HSL live- ja junat-kartalla -services)
   - Real-time API
