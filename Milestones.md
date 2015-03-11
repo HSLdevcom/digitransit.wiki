@@ -19,7 +19,7 @@
   - Test enviroment :point_left:
   - Configuration management :point_left:
   - Testing tools
-- Geocoding :point_left:
+- (https://github.com/HSLdevcom/geocoder/issues/1)[Geocoding] :point_left:
   - Geocoding architecture design :point_left:
   - Nationwide Geocoding API
   - Nationwide POI-search API
