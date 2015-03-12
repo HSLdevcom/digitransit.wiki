@@ -37,7 +37,9 @@
 - [Real-time data](https://github.com/HSLdevcom/navigator-server/milestones/Realtime%20improvements)
   - Real-time data inbound (Tampereen joukkoliikenne, Helmi-, HSL live- ja junat-kartalla -services)
   - Real-time API
-- [Routing](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
+- Routing
+  - [Routing specification](https://github.com/HSLdevcom/OpenTripPlanner/milestones/Default%20routing%20specification)
+  - [General OTP improvements](https://github.com/HSLdevcom/OpenTripPlanner/milestones/OTP%20improvements)
   - Routing API
   - Routing based on route data
   - Routing based on real-time data
