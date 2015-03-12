@@ -25,7 +25,7 @@
   - Geocoding architecture design :white_check_mark:
   - Nationwide Geocoding API :point_left:
   - Nationwide POI-search API :point_left:
-- Map
+- [Map](https://github.com/HSLdevcom/openjourneyplanner-map/milestones/Map)
   - Map data inbound (Open Street Map data)
   - Nationwide base map layer
   - Map styles
