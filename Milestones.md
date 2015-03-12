@@ -10,7 +10,7 @@
 - Development process design :white_check_mark:
 - Initial requirement analysis :white_check_mark:
 - Journey planner UI :point_left:
-  - UI prototypes (HSL-now, Navigator-proto) :point_left:
+  - [UI prototypes](https://github.com/HSLdevcom/hsl-now/milestones/Improved%20UI) (HSL-now, Navigator-proto) :point_left:
   - UI concept :point_left:
   - UI architecture design
   - UI components
