@@ -34,7 +34,7 @@
   - Route data management and administration UI
   - Route data validation, and feedback for source systems
   - Bicycling height data
-- Real-time data
+- [Real-time data](https://github.com/HSLdevcom/navigator-server/milestones/Realtime%20improvements)
   - Real-time data inbound (Tampereen joukkoliikenne, Helmi-, HSL live- ja junat-kartalla -services)
   - Real-time API
 - Routing
