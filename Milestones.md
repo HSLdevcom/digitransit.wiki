@@ -19,11 +19,11 @@
   - Test enviroment :point_left:
   - Configuration management :point_left:
   - Testing tools
-- Geocoding :point_left:
-  - [Geocoding Requirements](https://github.com/HSLdevcom/geocoder/issues/1) :point_left:
-  - Geocoding architecture design :point_left:
-  - Nationwide Geocoding API
-  - Nationwide POI-search API
+- [Geocoding](https://github.com/HSLdevcom/geocoder/milestones/Geocoding) :point_left:
+  - [Geocoding Requirements](https://github.com/HSLdevcom/geocoder/issues/1) :white_check_mark:
+  - Geocoding architecture design :white_check_mark:
+  - Nationwide Geocoding API :point_left:
+  - Nationwide POI-search API :point_left:
 - Map
   - Map data inbound (Open Street Map data)
   - Nationwide base map layer
