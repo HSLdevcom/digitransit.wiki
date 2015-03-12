@@ -8,7 +8,7 @@
 ***
 
 - Development process design :white_check_mark:
-- Initial requirement analysis :point_left:
+- Initial requirement analysis :white_check_mark:
 - Journey planner UI :point_left:
   - UI prototypes (HSL-now, Navigator-proto) :point_left:
   - UI concept :point_left:
