@@ -44,7 +44,7 @@
   - Routing based on route data
   - Routing based on real-time data
   - Multimodality (Busses, trains, trams, metros, flights, ferries, biking, walking, cars)
-  - Routing should be affected by height data for bicycling
+  - Routing should be affected by height data for bicycling and walking
 - Communication
 - User feedback process
 
