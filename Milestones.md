@@ -16,9 +16,9 @@
   - UI components
   - UI first version (Based on HSL theme)
 - [Test environment](https://github.com/HSLdevcom/openjourneyplanner-deploy/milestones/Test%20environment) :point_left:
-  - Test enviroment :point_left:
+  - Test enviroment :white_check_mark:
   - Other environments?
-  - Configuration management :point_left:
+  - Configuration management :white_check_mark:
   - Testing tools
 - [Geocoding](https://github.com/HSLdevcom/geocoder/milestones/Geocoding) :point_left:
   - [Geocoding Requirements](https://github.com/HSLdevcom/geocoder/issues/1) :white_check_mark:
