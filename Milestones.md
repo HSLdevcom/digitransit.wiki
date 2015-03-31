@@ -12,9 +12,9 @@
 - Journey planner UI :point_left:
   - [UI prototypes](https://github.com/HSLdevcom/hsl-now/milestones/Improved%20UI) (HSL-now, Navigator-proto) :point_left:
   - UI concept :point_left:
+  - [UI first version](https://github.com/HSLdevcom/openjourneyplanner-ui/milestones/v1) (Based on HSL theme)  :point_left:
   - UI architecture design
   - UI components
-  - UI first version (Based on HSL theme)
 - [Test environment](https://github.com/HSLdevcom/openjourneyplanner-deploy/milestones/Test%20environment) :point_left:
   - Test enviroment :white_check_mark:
   - Other environments?
