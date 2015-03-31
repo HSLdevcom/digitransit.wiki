@@ -25,10 +25,10 @@
   - Geocoding architecture design :white_check_mark:
   - Nationwide Geocoding API :point_left:
   - Nationwide POI-search API :point_left:
-- [Map](https://github.com/HSLdevcom/openjourneyplanner-map/milestones/Map)
-  - Map data inbound (Open Street Map data)
-  - Nationwide base map layer
-  - Map styles
+- [Map](https://github.com/HSLdevcom/openjourneyplanner-map/milestones/Map) :point_left:
+  - Map data inbound (Open Street Map data) :point_left:
+  - Nationwide base map layer :point_left:
+  - Map styles :white_check_mark:
 - [Route data](https://github.com/HSLdevcom/openjourneyplanner-data/milestones/Route%20data%20processing) :point_left:
   - Route data inbound from multiple sources (Cities, HSL, Liikennevirasto, etc.) :point_left:
   - Route data management and administration UI
