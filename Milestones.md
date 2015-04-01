@@ -11,7 +11,7 @@
 - Initial requirement analysis :white_check_mark:
 - Journey planner UI :point_left:
   - [UI prototypes](https://github.com/HSLdevcom/hsl-now/milestones/Improved%20UI) (HSL-now, Navigator-proto) :point_left:
-  - UI concept :point_left:
+  - [UI concept](https://github.com/HSLdevcom/openjourneyplanner/milestones/UI%20concept) :point_left:
   - [UI first version](https://github.com/HSLdevcom/openjourneyplanner-ui/milestones/v1) (Based on HSL theme)  :point_left:
   - UI architecture design
   - UI components
