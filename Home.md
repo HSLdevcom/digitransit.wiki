@@ -2,6 +2,7 @@
 * [Backlog & Kanban board](https://waffle.io/HSLdevcom/openjourneyplanner)
 * [Milestones](milestones) 
 * [Current application views](Current application views)
+* [User stories](User stories)
 
 ## Architecture
 * [Test environment](test environment)
