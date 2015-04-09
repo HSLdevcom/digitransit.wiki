@@ -125,7 +125,7 @@ Profiles refers to study about HSL passengers behavior and four major profiles w
 
 **A. Non experienced user finds a service**
 
-1. Hubert uses public transfer hardly ever. He has been on the bus sometimes when he is going for a late dinner and drinks to downtown with his wife but usually she takes care of timetables and tickets. This time Hubert is in trouble. He had to leave his car to garage for repairs. 
+1. Hubert uses public transfer hardly ever. He has been on the bus sometimes when he has gone for a late dinner and drinks to downtown with his wife but usually she has taken care of timetables and tickets. This time Hubert is in trouble. He is alone and he had to leave his car to garage for repairs. 
 2. He could call a taxi but car repairing is going to be so damn expensive that he decides to try public transport instead. 
 3. He is aware that local PT operator has some online service. He googles and finds a service. First view is not the main view but he soon finds how to make route search. 
 4. He does not know his current location or address, luckily OJP service tells it to him and he only needs to tell where he is going. 
