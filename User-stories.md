@@ -19,7 +19,8 @@ Profiles refers to study about HSL passengers behavior and four major profiles w
 
 ##User stories
 
-###Pia Planner (regular public transport passenger, travel card holder, monthly based period buyer)
+###Pia Planner    
+**(regular public transport passenger, travel card holder, monthly based period buyer)**    
 
 **A. Pia uses regular routes when commuting. - Home-work-daycare center (to pick up kids)-home**
 
@@ -65,7 +66,8 @@ Profiles refers to study about HSL passengers behavior and four major profiles w
 4. The family starts the journey... 
 
 
-###Dave Diver (regular public transport passenger, travel card holder, usually monthly based period buyer)
+###Dave Diver 
+**(regular public transport passenger, travel card holder, usually monthly based period buyer)**
 
 **A. Dave's daily commuting** 
 
@@ -91,7 +93,8 @@ Profiles refers to study about HSL passengers behavior and four major profiles w
 1. Dave has other things to do than think about public tranport, he does not set up the service. He expect that services learns what he needs.
 
 
-###Sonya Stray (uses public transport occasionally, no valid travel card for this area, visiting in a new area)
+###Sonya Stray 
+**(uses public transport occasionally, no valid travel card for this area, visiting in a new area)**
 
 **A. How to find a route in a new environment**
 
@@ -117,7 +120,8 @@ Profiles refers to study about HSL passengers behavior and four major profiles w
 5. She compares routes according price, duration, availability and convenience. She hopes there would be user recommendations from all service providers.
 
 
-###Hubert Hibernater (unfrequent public transport user, no travel card)
+###Hubert Hibernater 
+**(unfrequent public transport user, no travel card)**
 
 **A. Non experienced user finds a service**
 
@@ -135,8 +139,9 @@ Profiles refers to study about HSL passengers behavior and four major profiles w
 
 
 ##Other issues to deal with
-Disabilities: mobility, hear, sight
-User skills with mobile devices
-Mobile devices capabilities and market share
-Languages
+
+* Disabilities: mobility, hear, sight
+* User skills with mobile devices
+* Mobile devices capabilities and market share
+* Languages
 
