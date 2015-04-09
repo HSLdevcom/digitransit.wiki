@@ -71,7 +71,7 @@ Profiles refers to study about HSL passengers behavior and four major profiles w
 
 **A. Dave's daily commuting** 
 
-1. Dave wakes up a bit later than usually and he realises there is not much time to loose. Anyway he need to go to shower before breakfast. He realises soon he will be late. 
+1. Dave wakes up a bit later than usually and he realises there is not much time to loose. Anyway, he need to have a shower before breakfast. He realises soon he will be late. 
 2. After a quick breakfast he rockets out and pulls out his mobile. While he eats rest of his sandwich, he looks from OJP to see which of the two bus stops is better for him. He selects the one where bus arrives soon. 
 3. He must run last meters to catch the bus but he is happy he did not have to wait.
 4. In the bus his attention goes to surfing in social media.
