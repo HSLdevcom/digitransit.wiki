@@ -1,5 +1,5 @@
 ## Product
-* [Backlog & Kanban board](https://waffle.io/HSLdevcom/openjourneyplanner)
+* [Backlog & Kanban board](https://waffle.io/HSLdevcom/digitransit)
 * [Milestones](milestones) 
 * [Current application views](Current application views)
 * [User stories](User stories)
