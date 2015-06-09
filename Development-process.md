@@ -53,7 +53,7 @@ When new functionality is in production it should be communicated to all stakeho
 ## Branching, backlog and milestones
 All code that we work on must reside under https://github.com/HSLdevcom. Repositories should be either:
 * Forks from other repositories (e.g. OpenTripPlanner)
-* Our own work (e.g. OpenJourneyPlanner)
+* Our own work (e.g. Digitransit UI)
 
 Forks from projects that are not controlled by us are done for two reasons:
 * It enables us to use our own issue management for every software component
