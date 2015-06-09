@@ -13,7 +13,7 @@ Friday agenda is crafted during the week. Everyone can suggest agenda topics in 
 
 ## Kanban board and workflow
 
-[See our real Kanban board here](https://waffle.io/HSLdevcom/openjourneyplanner)
+[See our real Kanban board here](https://waffle.io/HSLdevcom/digitransit)
 
 ![](https://github.com/hsldevcom/openjourneyplanner/blob/master/wiki/img/process/kanban.png?v=1)
 
