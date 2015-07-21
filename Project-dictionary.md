@@ -26,4 +26,42 @@ Terms also used in GTFS or OpenTripPlanner are marked.
         take a taxi to destination.
         Commonly used synonyms: <i>journey</i></dd>
 
+    <dt>origin, lähtöpaikka</dt>
+    <dd>When the context is a person; the geographical point where an itinerary begins.
+        When the context is a route; the first stop on the route or the first location on the headsign.
+        </dd>
+
+    <dt>destination, määränpää</dt>
+    <dd>When the context is a person; the geographical point where an itinerary ends.
+        When the context is a route; the last stop on the route or the last location on the headsign.
+        </dd>
+
+    <dt>headsign</dt>
+    <dd>Description of a route usually written on the front of the vehicle.
+        For example: "Helsinki" (for just the destination) or "Helsinki - Tampere" (for both the origin and destination).
+        </dd>
+
+    <dt>position, sijainti</dt>
+    <dd>The current location of a user, usually measured with GPS.
+        <strong>Note:</strong> <i>geolocationing</i> is used as the technical term for acquire the position with the instruments in the user's device.
+        </dd>
+
+    <dt>location, paikka</dt>
+    <dd>A geographical point where something is, usually given as coordinates.
+        </dd>
+
+    <dt>(transportation) mode, kulkumuoto</dt>
+    <dd>Means of transport, for example: walking, cycling, driving a car, bus, train, tram, ferry, taxi, airplane.
+        </dd>
+
+    <dt>point of interest / POI</dt>
+    <dd>A public service or amenity (eg. a hospital or a church), a landmark (eg. the Sibelius monument), business (eg. ABC fuel station)
+        or other geographical place of general interest.
+        </dd>
+
+    <dt>(reverse) geocoding</dt>
+    <dd>Finding the location (coordinates) of something, for example an address or a POI.
+        Reverse geocoding is determining the human readable textual form for coordinates, and is inherently ambiguous because places can have both addresses and names.
+        </dd>
+
 </dl>
