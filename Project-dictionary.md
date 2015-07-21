@@ -26,6 +26,10 @@ Terms also used in GTFS or OpenTripPlanner are marked.
         take a taxi to destination.
         Commonly used synonyms: <i>journey</i></dd>
 
+    <dt>leg</dt>
+    <dd>One part of an itinerary.
+        </dd>
+
     <dt>origin, lähtöpaikka</dt>
     <dd>When the context is a person; the geographical point where an itinerary begins.
         When the context is a route; the first stop on the route or the first location on the headsign.
@@ -62,6 +66,22 @@ Terms also used in GTFS or OpenTripPlanner are marked.
     <dt>(reverse) geocoding</dt>
     <dd>Finding the location (coordinates) of something, for example an address or a POI.
         Reverse geocoding is determining the human readable textual form for coordinates, and is inherently ambiguous because places can have both addresses and names.
+        </dd>
+
+    <dt>Helsinki Region Transport / HRT, Helsingin seudun liikenne / HSL</dt>
+    <dd>The public transportation agency in Helsinki region.
+        </dd>
+
+    <dt>JORE / joukkoliikennerekisteri</dt>
+    <dd>"Public transportation registry". The database of HSL for public transportation in the Helsinki region.
+        </dd>
+
+    <dt>Vallu</dt>
+    <dd>Public transportation registry of Finnish Transport Agency for all long distance public transportation in Finland.
+        </dd>
+
+    <dt>Kalkati</dt>
+    <dd>An XML format used for Vallu exports.
         </dd>
 
 </dl>
