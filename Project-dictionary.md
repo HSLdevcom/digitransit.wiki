@@ -8,9 +8,19 @@ Terms also used in GTFS or OpenTripPlanner are marked.
 
 
 <dl>
-    <dt>route, linja</dt>
+    <dt>route (GTFS, OTP), linja</dt>
     <dd>Public transport service shown to customers as a single ID, usually from point A to B and back. For example: trams <strong>1</strong> and <strong>1A</strong>, buses <strong>18</strong> and <strong>102T</strong>, or train <strong>A</strong>.
         Commonly used synonyms: <i>line</i></dd>
+
+    <dt>pattern (OTP)</dt>
+    <dd>A variation in the stops used by a route. For example a tram entering/departing service from/to the depot usually joins at the middle of the route,
+        or a route might have a short term diversion (<i>poikkeusreitti</i>) without changing the route name (longer diversions usually are marked as different routes).
+        </dd>
+
+    <dt>block (GTFS)</dt>
+    <dd>If customers can stay aboard a vehicle that changes its route, the trips belong to the same <em>block</em>.
+        For example tram 2 arriving to Olympialaituri departs as tram 3: 2 and 3 are opposite sides on a circular route.
+        </dd>
 
     <dt>trip (GTFS, OTP), lähtö</dt>
     <dd>A specific occurance of a route, usually identified by the route and exact departure time from the first stop. For example bus 102 leaving from Otaniemi on 2015-05-01 10:00.
