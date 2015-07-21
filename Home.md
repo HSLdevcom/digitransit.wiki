@@ -3,6 +3,7 @@
 * [Milestones](milestones) 
 * [Current application views](Current application views)
 * [User stories](User stories)
+* [Project dictionary](Project dictionary)
 
 ## Architecture
 * [Test environment](test environment)
