@@ -1,4 +1,4 @@
-Many terms related to public transportation have multiple meanings fir different speakers.
+Many terms related to public transportation have multiple meanings for different speakers.
 In addition translations between English and Finnish might be unintuitive,
 as the most similar word in the other language might refer to different thing.
 
@@ -20,6 +20,10 @@ Terms also used in GTFS or OpenTripPlanner are marked.
     <dt>block (GTFS)</dt>
     <dd>If customers can stay aboard a vehicle that changes its route, the trips belong to the same <em>block</em>.
         For example tram 2 arriving to Olympialaituri departs as tram 3: 2 and 3 are opposite sides on a circular route.
+        </dd>
+
+    <dt>timepoint (GTFS), (ajan)tasauspysäkki</dt>
+    <dd>A stop for a route where the vehicle will not depart until the scheduled departure time.
         </dd>
 
     <dt>trip (GTFS, OTP), lähtö</dt>
