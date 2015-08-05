@@ -30,6 +30,9 @@ Terms also used in GTFS or OpenTripPlanner are marked.
     <dd>A specific occurance of a route, usually identified by the route and exact departure time from the first stop. For example bus 102 leaving from Otaniemi on 2015-05-01 10:00, or more generally (e.g. a GTFS trip) leaving from Otaniemi at 10:00 on specified days (e.g. Monday to Friday from 2015-08-10 to 2016-05-31 excluding holidays).
         </dd>
 
+    <dt>service (GTFS)<dt>
+    <dd>Combination of trips that operate on certain weekdays (given in GTFS calendar.txt), with exceptional missing and additional days (calendar_dates.txt) for a given time period (from date A to date B).</dd>
+
     <dt>(transportation) mode, kulkumuoto</dt>
     <dd>Means of transport, for example: walking, cycling, driving a car, bus, train, subway, tram, ferry, taxi, airplane.
         </dd>
