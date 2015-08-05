@@ -1,7 +1,7 @@
 Currently the GTFS produced from HSL JORE data
 
 - does not combine services (twice as many) and trips (three times as many) causing data processing to consume more resources (in some cases preventing using ready made tools) and hiding information about relations.
-  For example this makes inferring the standard timetable for a route and detecting common (i.e. affecting multiple or even most routes) exceptions in services (which are noteworthy for customers) difficult. Optimally calendar.txt and calendar_dates.txt should be constructed so that, for example, weekday timetable would have a footnote "not valid on 24.12., which operates according to Saturday service".
+  For example this makes inferring the standard timetable for a route and detecting common (i.e. affecting multiple or even most routes) exceptions in services (which are noteworthy for customers) difficult. Optimally the standard timetable should be fully described in calendar.txt and exceptions in calendar_dates.txt so that, for example, weekday timetable would have a footnote "not valid on 24.12., which operates according to Saturday service" (the weekday services would have an exceptional break and the Saturday services an exceptional addition for that day in calendar_dates).
 - does not have timepoint information, which makes route timetables very unwieldy (it would show every stop) or of limited use (showing only the first stop on the route),
   and impacts routing quality.
 - does not have Swedish translations.
