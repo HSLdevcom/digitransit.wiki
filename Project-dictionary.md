@@ -9,11 +9,11 @@ Terms also used in GTFS or OpenTripPlanner are marked.
 
 <dl>
     <dt>route (GTFS, OTP), linja</dt>
-    <dd>Public transport service shown to customers as a single ID, usually from point A to B and back. For example: trams <strong>1</strong> and <strong>1A</strong>, buses <strong>18</strong> and <strong>102T</strong>, or train <strong>A</strong>.
+    <dd>Public transport service shown to customers under a single name, usually from point A to B and back. For example: trams <strong>1</strong> and <strong>1A</strong>, buses <strong>18</strong> and <strong>102T</strong>, or train <strong>A</strong>.
         Commonly used synonyms: <i>line</i></dd>
 
     <dt>pattern (OTP)</dt>
-    <dd>A variation in the stops used by a route. For example a tram entering/departing service from/to the depot usually joins at the middle of the route,
+    <dd>Sequence of stops as used by a specific direction and variant of a route. For example a tram entering/departing service from/to the depot usually joins at the middle of the route,
         or a route might have a short term diversion (<i>poikkeusreitti</i>) without changing the route name (longer diversions usually are marked as different routes).
         </dd>
 
@@ -26,12 +26,12 @@ Terms also used in GTFS or OpenTripPlanner are marked.
     <dd>A stop for a route where the vehicle will not depart until the scheduled departure time.
         </dd>
 
-    <dt>trip (GTFS, OTP), lähtö</dt>
-    <dd>A specific occurance of a route, usually identified by the route and exact departure time from the first stop. For example bus 102 leaving from Otaniemi on 2015-05-01 10:00.
+    <dt>trip (GTFS, OTP), lähtö / vuoro</dt>
+    <dd>A specific occurance of a route, usually identified by the route and exact departure time from the first stop. For example bus 102 leaving from Otaniemi on 2015-05-01 10:00, or more generally (e.g. a GTFS trip) leaving from Otaniemi at 10:00 on specified days (e.g. Monday to Friday from 2015-08-10 to 2016-05-31 excluding holidays).
         </dd>
 
     <dt>(transportation) mode, kulkumuoto</dt>
-    <dd>Means of transport, for example: walking, cycling, driving a car, bus, train, tram, ferry, taxi, airplane.
+    <dd>Means of transport, for example: walking, cycling, driving a car, bus, train, subway, tram, ferry, taxi, airplane.
         </dd>
 
     <dt>itinerary, reitti</dt>
@@ -54,7 +54,7 @@ Terms also used in GTFS or OpenTripPlanner are marked.
         When the context is a route; the last stop on the route or the last location on the headsign.
         </dd>
 
-    <dt>headsign</dt>
+    <dt>headsign, linjakilpi</dt>
     <dd>Description of a route usually written on the front of the vehicle.
         For example: "Helsinki" (for just the destination) or "Helsinki - Tampere" (for both the origin and destination).
         </dd>
@@ -68,10 +68,6 @@ Terms also used in GTFS or OpenTripPlanner are marked.
     <dd>A geographical point where something is, usually given as coordinates.
         </dd>
 
-    <dt>(transportation) mode, kulkumuoto</dt>
-    <dd>Means of transport, for example: walking, cycling, driving a car, bus, train, tram, ferry, taxi, airplane.
-        </dd>
-
     <dt>point of interest / POI</dt>
     <dd>A public service or amenity (eg. a hospital or a church), a landmark (eg. the Sibelius monument), business (eg. ABC fuel station)
         or other geographical place of general interest.
@@ -82,7 +78,7 @@ Terms also used in GTFS or OpenTripPlanner are marked.
         Reverse geocoding is determining the human readable textual form for coordinates, and is inherently ambiguous because places can have both addresses and names.
         </dd>
 
-    <dt>Helsinki Region Transport / HRT, Helsingin seudun liikenne / HSL</dt>
+    <dt>Helsinki Regional Transport Authority HSL / Helsinki Region Transport HSL, HSL Helsingin seudun liikenne</dt>
     <dd>The public transportation agency in Helsinki region.
         </dd>
 
