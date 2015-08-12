@@ -6,10 +6,10 @@ Add trust between "business team" and "development team" by continuously adding 
 
 ## One week development cadence
 * Tuesday 10:00 - 11:00; Planning
-* Friday 14:00 - 16:00; Review and visioning
+* Friday 14:00 - 15:00; Review
 * Every Day 10:00 - 10:15; Daily
 
-Friday agenda is crafted during the week. Everyone can suggest agenda topics in "team chat application".
+Friday agenda is crafted during the week. Everyone can suggest agenda topics in slack.
 
 ## Kanban board and workflow
 
