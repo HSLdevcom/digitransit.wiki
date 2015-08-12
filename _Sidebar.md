@@ -3,3 +3,4 @@
 - [Architecture](architecture)
 - [Components](components)
 - [Data flows](dataflows)
+- [Installation](installation)
