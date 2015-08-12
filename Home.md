@@ -3,14 +3,21 @@ Digitransit Platform is a open source journey planning solution that combines se
 ## Licensing
 The source code of the platform is dual-licensed under the EUPL v1.2 and AGPLv3 licenses.
 
+## Demo
+* [matka.hsl.fi](http://matka.hsl.fi/)
+
+## Digitransit
+* [High level architecture](architecture)
+* [Components](components)
+* [Dataflows](dataflows)
+* [Installation](Installation)
+* [Work with us](work with us)
+
 ## Project Links
 * [Project dictionary](Project dictionary)
 * [Kanban board](https://waffle.io/HSLdevcom/digitransit)
 * [Rough milestones](milestones) 
-* [Current application views](Current application views)
-* [User stories](User stories)
+* [Current application views](current application views)
+* [User stories](user stories)
 * [Development process](development process)
-* [Slack chatroom](https://hsldevcom.slack.com/) (private)
-
-## Misc external links
-* [http://dev.hsl.fi/](http://dev.hsl.fi/)
+* [Slack chatroom](https://hsldevcom.slack.com/) (private) 
