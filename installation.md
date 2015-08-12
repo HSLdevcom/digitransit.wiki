@@ -1,13 +1,18 @@
 1. Requirements
+
 2. Initialize server
+
 3. Customize digitransit-deploy
+
 4. Build Open Trip Planner graph
+
 - Configure Open Street Map datasource
 - Configure GTFS datasources
 - Configure other datasources
 - Converting other formats into GTFS
 - Fitting GTFS shapes onto Open Street Map roads
 - Build OTP graph
+
 5. Setup digitransit-geocoder
 - Configure Open Street Map datasource
 - Configure custom datasources
