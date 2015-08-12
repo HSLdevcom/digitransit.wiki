@@ -1,2 +1,5 @@
 [[images/logo.png]]
-[Home](Home)
+- [Home](Home)
+- [Architecture](architecture)
+- [Components](components)
+- [Data flows](dataflows)
