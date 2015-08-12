@@ -1,1 +1,1 @@
-[[/images/architecture]
+![Architecture](images/architecture1)
