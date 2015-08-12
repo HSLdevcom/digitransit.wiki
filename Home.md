@@ -6,7 +6,7 @@ The source code of the platform is dual-licensed under the EUPL v1.2 and AGPLv3 
 ## Demo
 * [matka.hsl.fi](http://matka.hsl.fi/)
 
-## Digitransit plarform
+## Digitransit platform
 * [High level architecture](architecture)
 * [Components](components)
 * [Dataflows](dataflows)
