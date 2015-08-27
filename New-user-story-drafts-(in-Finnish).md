@@ -155,3 +155,6 @@ haku tarkentuu oikeaan paikkaan.
 - Uimahalli-tarina on sekä lipas että palvelukartta, tarvitaan erikseen tarinat
 - Typot, onko parempi valita paras match vai antaa käyttäjän valita vaikka
   muutosetäisyys olisi pieni?
+- Käyttäjä ei tiedä kohteiden osoitetta, mutta osaa katsoa oikeat paikat kartalta (klikkaus, reverse?)
+- Haut pysäkkien nimillä ja numeroilla
+- Kohteena tapahtuma (Flow), vaikuttaako aika hakutulokseen (tuleeko tulosta, jos Flow ei ole käynnissä hakuhetkellä)
