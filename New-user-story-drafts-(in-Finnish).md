@@ -18,9 +18,9 @@ kohteista. Hanna on hakenut aiemmin reitin toimistolta, joten toimiston osoite
 löytyy listasta ja Hanna valitsee sen lähdöksi klikkaamalla. Fokus siirtyy
 automaattisesti määränpääkenttään, johon Hanna kirjoittaa nopeasti "Salomonkatu
 2" ja painaa enteriä. Reittiopas hakee hänelle reitin suoraan, koska kadun nimi
-on ainutlaatuinen palvelun sisältämässä osoiteaineistossa. 
+on ainutlaatuinen palvelun sisältämässä osoiteaineistossa.**
 
-Jos osoite ei ole uniikki tai hakutermi ei suoraan täsmää osoitteeseen/paikkaan/pysäkinnimeen järjestelmä tekee haus lähimmällä vastaavalla ja ilmoittaa käyttäjälle ettei täysin vastaava löydy, sekä ilmoittaa muut lähimmät vastaavat** Reitin sivulla Hanna muuttaa
+**Jos osoite ei ole uniikki tai hakutermi ei suoraan täsmää osoitteeseen/paikkaan/pysäkinnimeen järjestelmä tekee haun lähimmällä vastaavalla ja ilmoittaa käyttäjälle ettei täysin vastaava löydy, sekä ilmoittaa muut lähimmät vastaavat** Reitin sivulla Hanna muuttaa
 kellonajan ja päivän oikeaksi.
 
 ### Lähiaikataulut
