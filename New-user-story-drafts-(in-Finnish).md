@@ -13,12 +13,14 @@
 ### Nopea kirjoittaja
 Hanna suunnittelee illalla kotonaan seuraavaa työpäiväänsä. Hänen kalenterissaan
 on merkattuna koulutus Salomonkatu 2:ssa klo 13. Hän avaa Reittioppaan
-läppärillään ja klikkaa etusivulla lähtö-kenttää, joka avaa listan edellisistä
+läppärillään ja **klikkaa etusivulla lähtö-kenttää, joka avaa listan edellisistä
 kohteista. Hanna on hakenut aiemmin reitin toimistolta, joten toimiston osoite
 löytyy listasta ja Hanna valitsee sen lähdöksi klikkaamalla. Fokus siirtyy
 automaattisesti määränpääkenttään, johon Hanna kirjoittaa nopeasti "Salomonkatu
 2" ja painaa enteriä. Reittiopas hakee hänelle reitin suoraan, koska kadun nimi
-on ainutlaatuinen pk-seudulla (ja koko Suomessa). Reitin sivulla Hanna muuttaa
+on ainutlaatuinen palvelun sisältämässä osoiteaineistossa. 
+
+Jos osoite ei ole uniikki tai hakutermi ei suoraan täsmää osoitteeseen/paikkaan/pysäkinnimeen järjestelmä tekee haus lähimmällä vastaavalla ja ilmoittaa käyttäjälle ettei täysin vastaava löydy, sekä ilmoittaa muut lähimmät vastaavat** Reitin sivulla Hanna muuttaa
 kellonajan ja päivän oikeaksi.
 
 ### Lähiaikataulut
