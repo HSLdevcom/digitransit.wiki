@@ -118,48 +118,47 @@ Takeshi katsoo reitin, toteaa sen liian hankalaksi ja hitaaksi.
 - Hakee tabletilla
 
 ### Uimahallille
-Olavi haluaa uimaan, kirjoittaa "uima". Reittiopas tarjoaa vaihtoehtoina
+**Olavi haluaa uimaan, kirjoittaa "uima". Reittiopas tarjoaa vaihtoehtoina
 "Uimaluoto", "Uimarannantie" ja "Uimarinpolku", sekä eri kategoriassa uimapalveluja
 (mitkä nyt onkaan aakkosessa ensin uimahalleista, -rannoista jne.). Olavi kirjoittaa
 hakuun vielä lisäksi "h":n, jolloin katunimiä ei enää löydy ja poi-kategoriaan
 tulee uimahalleja aakkosjärjestyksessä, joista hän valitsee valikosta Espoonlahden
-uimahallin.
+uimahallin.**
 
 ### Jyväskylään
-Olavilla on lapsenlapsen kastajaiset Tikkakosken kirkolla, Jyväskylässä,
+**Olavi tekee haun Helsingissä. Olavilla on lapsenlapsen kastajaiset Tikkakosken kirkolla, Jyväskylässä,
 Kirkkokatu 16. Reittiopas ehdottaa osoitetta Helsingistä ja Espoosta, mutta
 kirjoittamalla osoitteen perään "Jyväskylä" (pilkulla tai ilman pilkkua)
-haku tarkentuu oikeaan paikkaan.
-
+haku tarkentuu oikeaan paikkaan.**
 
 ## Saara, pyöräilijä
-- Haluaa nähdä vertailuksi pyörämatkan
+- **Haluaa nähdä vertailuksi pyörämatkan**
 - Haluaa pyöräilyreitin, jossa on vähemmän mäkiä (muutettava sakkokerroin
   jokaisesta nousumetristä / jyrkkyydestä?)
-- Haluaa karsia hausta pois tietyt linjat
+- **Haluaa karsia hausta pois tietyt linjat**
 - Haluaa nähdä kaupunkipyörät osana reittiä
 - Haluaa pyörän kuljetuksen junassa osana reittiä
 
 
 # Käsittelemättömiä skenaarioita
-- osoitteen kirjoitus ilman numeroa -> tarjoaa numeroita
+- **osoitteen kirjoitus ilman numeroa -> tarjoaa numeroita -> ehkä helpompi antaa käyttäjän kirjoittaa numeron**
 - vanhat hakukohteet kaikilla laitteilla
 - Maaseutu
 
-  + "Hae koko maasta" -painike
-  + Kaupunkien tunnistus katujen ohi, myös valitsematta "Hae koko maasta"
-    vaihtoehtoina "keskusta" (piste OSMista) ja terminaalit
-  + Miten valita koko maan haku ennen osoitteen kirjoittamista, jotta saisi
-    prefixin perusteella ehdotuksia?
+  + **"Hae koko maasta" -painike**
+  + **Kaupunkien tunnistus katujen ohi, myös valitsematta "Hae koko maasta"
+    vaihtoehtoina "keskusta" (piste OSMista) ja terminaalit**
+  + **Miten valita koko maan haku ennen osoitteen kirjoittamista, jotta saisi
+    prefixin perusteella ehdotuksia?**
 
-- Ei PK kaupunkiseudulla (Tampere, Turku, Oulu). Haku tunnistaa sijainnin ja
-  1) antaa vain paikallisen kaupungin tulokset vai 2) antaa paikallisen
+- Ei PK kaupunkiseudulla (Tampere, Turku, Oulu). **Haku tunnistaa sijainnin ja
+  1) antaa vain paikallisen kaupungin tulokset** vai 2) antaa paikallisen
   pk-seudun lisäksi
-- Jos osoitehaku ei anna tulosta pk-seudulla, mutta antaa koko maasta,
-  tulisiko näitä ehdottaa vaikka koko maan hakua ei ole eksplisiittiesti valittu?
+- **Jos osoitehaku ei anna tulosta pk-seudulla, mutta antaa koko maasta,
+  tulisiko näitä ehdottaa vaikka koko maan hakua ei ole eksplisiittiesti valittu? ->vaatii UI speksausta**
 - Uimahalli-tarina on sekä lipas että palvelukartta, tarvitaan erikseen tarinat
 - Typot, onko parempi valita paras match vai antaa käyttäjän valita vaikka
-  muutosetäisyys olisi pieni?
-- Käyttäjä ei tiedä kohteiden osoitetta, mutta osaa katsoa oikeat paikat kartalta (klikkaus, reverse?)
-- Haut pysäkkien nimillä ja numeroilla
-- Kohteena tapahtuma (Flow), vaikuttaako aika hakutulokseen (tuleeko tulosta, jos Flow ei ole käynnissä hakuhetkellä)
+  muutosetäisyys olisi pieni? **-> valitaan paras match**
+- **Käyttäjä ei tiedä kohteiden osoitetta, mutta osaa katsoa oikeat paikat kartalta (klikkaus, reverse?), osoite näytettävä käyttöliittymässä**
+- **Haut pysäkkien nimillä ja numeroilla**
+- **Kohteena tapahtuma (Flow), vaikuttaako aika hakutulokseen (tuleeko tulosta, jos Flow ei ole käynnissä hakuhetkellä) -> hyödynnetään OSMia ja tapahtuman voimassaoloa. Näkyy hakutuloksessa määriteltävän ajan ennen tapahtuman alkua ja tapahtuman aikana + määritellyn ajan päättymisen jälkeen.**
