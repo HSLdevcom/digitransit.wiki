@@ -29,14 +29,16 @@ Hän on usein matkustanut Kampin kautta, joten hän tietää mikä linja on sopi
 ja etsii sen kännykällään lähimpien pysäkkien tiedoista käyttämättä Reittihakua.
 
 ### Olematon katu
-Seuraavalla viikolla Hanna on saanut asiakkaan osoitteen työkaveriltaan
+**Seuraavalla viikolla Hanna on saanut asiakkaan osoitteen työkaveriltaan
 suullisesti. Osoite löytyy kalenterista, mutta on valitettavasti väärin:
 Someronkatu 1, kun oikea osoite olisi Somerontie 1. Hän kirjoittaa osoitteen
 määränpäähän ja painaa tottuneesti enteriä, mutta Reittiopas ei tee hakua, vaan
 ilmoittaa väärästä kadunnimestä ja ehdottaa muita vaihtoehtoja (nykyinen
 reittiopas antaa: Somerontie, Somerikkotie, Somerikkokuja, Somerikkopolku,
 Somertie) samalla osoitenumerolla. Vaihtoehdot näkyvät myös kartalla, jonka
-perusteella Hanna osaa valita ainoan Vallilassa olevan vaihtoehdon.
+perusteella Hanna osaa valita ainoan Vallilassa olevan vaihtoehdon.**
+
+**-> Muutetaan kuten edellä, käytetään lähintä vastinetta ja ilmoitetaan käyttäjälle**
 
 ### Olematon numero
 Katu on olemassa, mutta numeroa ei ole.
@@ -44,12 +46,12 @@ Katu on olemassa, mutta numeroa ei ole.
 Onko mahdollista, että käyttäjä oikeasti haluaa "osoitteeseen", jota ei
 oikeastaan ole olemassa?
 
-A) Kaikki olemassa olevat osoitteet on tiedossa, joten Reittiopas tarjoaa vain
+**A) Kaikki olemassa olevat osoitteet on tiedossa, joten Reittiopas tarjoaa vain
 niitä. Pitäisikö keskittää saman puolen numeroihin:
-olematon numero 15 tarjoaisi 11, 13, 17, 19?
+olematon numero 15 tarjoaisi 11, 13, 17, 19?**
 
-B) Osoitekanta ei ole kattava, joten numero interpoloidaan tiedetyistä
-(eli jos on OSM + tieverkko, ei VRK:ta).
+**B) Osoitekanta ei ole kattava, joten numero interpoloidaan tiedetyistä
+(eli jos on OSM + tieverkko, ei VRK:ta).**
 
 ### Katuja eri kaupungeissa
 Haku "Kirkkokatu 2"
