@@ -41,7 +41,7 @@ perusteella Hanna osaa valita ainoan Vallilassa olevan vaihtoehdon.**
 **-> Muutetaan kuten edellä, käytetään lähintä vastinetta ja ilmoitetaan käyttäjälle**
 
 ### Olematon numero
-Katu on olemassa, mutta numeroa ei ole.
+**Katu on olemassa, mutta numeroa ei ole.**
 
 Onko mahdollista, että käyttäjä oikeasti haluaa "osoitteeseen", jota ei
 oikeastaan ole olemassa?
@@ -54,15 +54,17 @@ olematon numero 15 tarjoaisi 11, 13, 17, 19?**
 (eli jos on OSM + tieverkko, ei VRK:ta).**
 
 ### Katuja eri kaupungeissa
-Haku "Kirkkokatu 2"
+**Haku "Kirkkokatu 2"**
 
-A) Numero löytyy monesta kaupungista -> ei suorita hakua enteristä vaan antaa
-vaihtoehdot
+**A) Numero löytyy monesta kaupungista -> ei suorita hakua enteristä vaan antaa
+vaihtoehdot**
 
-B) Numero on vain yhdessä kaupungissa, vaikka katu onkin monessa -> tekee haun
+**-> Muutetaan kuten edellä, käytetään lähintä vastinetta ja ilmoitetaan käyttäjälle**
 
-Counterpoint: Nykyinen arpoo aina jonkin osoitteen oli se miten kaukaa haettu
-tahansa, joka pitää monella klikillä korjata.
+**B) Numero on vain yhdessä kaupungissa, vaikka katu onkin monessa -> tekee haun**
+
+**Counterpoint: Nykyinen arpoo aina jonkin osoitteen oli se miten kaukaa haettu
+tahansa, joka pitää monella klikillä korjata. -> toteutetaan paremmalla käytettävyydellä**
 
 ### Monta rappua
 Eräänä päivänä Hanna tietää aikataulunsa tulevan olemaan erittäin kireä. Hän
@@ -78,24 +80,23 @@ että kohdeosoitteen raput näkyvät korostettuina ja siitä että niihin tarjot
 kävelyohjeet erikseen?
 
 ### Osoite ruotsiksi
-Asiakas on ruotsinkielinen ja on antanut osoitteensa ruotsiksi. Tämä toimii
-silti reittioppaassa, vaikka Hannan oletuskieli onkin suomi.
+**Asiakas on ruotsinkielinen ja on antanut osoitteensa ruotsiksi. Tämä toimii
+silti reittioppaassa, vaikka Hannan oletuskieli onkin suomi.**
 
 ### Kutsuplus
 Reitti on hankala, näkyvillä on myös arvio kutsuplussan nopeudesta.
-
 
 ## Takeshi, turisti
 - ei tunne aluetta
 - Alvar Aalto -fani
 - Viettää pk-seudulla yhden päivän
 - Haluaa käydä Aaltoyliopiston päärakennuksella, Dipolissa, Aallon ateljeella,
-  Finlandia-talolla
-- Tietää kohteen osoitteen ruotsinkielisestä esitteestä, ei tiedä sen olevan ruotsia
+  Finlandia-talolla **-> POI kohteet OSMista**
+- **Tietää kohteen osoitteen ruotsinkielisestä esitteestä, ei tiedä sen olevan ruotsia -> osoite, poi, pysäkinnimi pitää toimia suomeksi/ruotsiksi/(englanniksi) kaikissa käyttöliittymien kieliversioissa**
 - Tulee lentokentältä, lähtee samana päivänä Tallinkin terminaalista
-- Haluaa käydä syömässä
-- Haluaa aina reitin juuri sillä hetkellä omasta sijainnistaan
-- Hakee vain kännykällä
+- Haluaa käydä syömässä **-> haetaan kaupalliset palvelut OSMista mikäli ne siellä ovat (vaatii ehkä muutosta käyttöliittymään jotta ei tule infoähkyä**
+- **Haluaa aina reitin juuri sillä hetkellä omasta sijainnistaan**
+- **Hakee vain kännykällä**
 - Valmis maksamaan enemmän, jos se nopeuttaa tai vähentää kävelyä paljon
 
 ### Aaltoon
@@ -103,13 +104,13 @@ Takeshi saapuu aamulla Helsinki-Vantaalle. Hänellä on 12 tuntia aikaa tutustua
 Alvar Aallon parhaisiin töihin ennenkuin hänen laivansa Tallinaan lähtee
 Länsisatamasta. Takeshi avaa reittioppaan, joka tunnistaa ettei hänen selaimensa
 hyväksy suomea ja valitsee automaattisesti käyttöliittymän kieleksi englannin.
-Takeshin arkkitehtuuriopaskirja ei anna osoitteita, vaan ainoastaan rakennusten
+**Takeshin arkkitehtuuriopaskirja ei anna osoitteita, vaan ainoastaan rakennusten
 nimiä, joten hän aloittaa kirjoittamalla tabletillaan määränpääksi "Aalto
-university".
+university".**
 
 ### Missä olen
 Takeshi katsoo reitin, toteaa sen liian hankalaksi ja hitaaksi.
-Haluaa tilata taksin, jota varten tarvitsee nykyisen sijaintinsa osoitteen.
+**Haluaa tilata taksin, jota varten tarvitsee nykyisen sijaintinsa osoitteen.**
 
 
 ## Olavi, eläkeläinen
