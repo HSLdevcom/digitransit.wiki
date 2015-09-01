@@ -22,7 +22,7 @@ on ainutlaatuinen palvelun sisältämässä osoiteaineistossa.**
 
 **Jos osoite ei ole uniikki tai hakutermi ei suoraan täsmää osoitteeseen/paikkaan/pysäkinnimeen järjestelmä tekee haun lähimmällä vastaavalla ja ilmoittaa käyttäjälle ettei täysin vastaava löydy, sekä ilmoittaa muut lähimmät vastaavat, ESIM:
 "Showing results for _heimtrainer_
-No results found for _heimtrnhmn_. Did you mean something else...**
+No results found for _heimtrnhmn_. Did you mean something else...(lista muista matcheista + hakukenttä)**
 
 Reitin sivulla Hanna muuttaa kellonajan ja päivän oikeaksi.
 
