@@ -44,17 +44,20 @@ perusteella Hanna osaa valita ainoan Vallilassa olevan vaihtoehdon.**
 **-> Muutetaan kuten edellä, käytetään lähintä vastinetta ja ilmoitetaan käyttäjälle**
 
 ### Olematon numero
+
 **Katu on olemassa, mutta numeroa ei ole.**
 
 Onko mahdollista, että käyttäjä oikeasti haluaa "osoitteeseen", jota ei
 oikeastaan ole olemassa?
 
-**A) Kaikki olemassa olevat osoitteet on tiedossa, joten Reittiopas tarjoaa vain
-niitä. Pitäisikö keskittää saman puolen numeroihin:
-olematon numero 15 tarjoaisi 11, 13, 17, 19?**
+A) Kaikki olemassa olevat osoitteet on tiedossa, joten Reittiopas tarjoaa vain
+niitä. 
 
-**B) Osoitekanta ei ole kattava, joten numero interpoloidaan tiedetyistä
-(eli jos on OSM + tieverkko, ei VRK:ta).**
+**B) Osoitekanta ei ole kattava (eli jos on OSM + tieverkko, ei VRK:ta), joten numero interpoloidaan tiedetyistä, ja mieluimmin saman puolen numeroista:
+olematon numero 15 tarjoaisi lähintä paritonta, ensisijaisesti pienempää silloin kuin erotus on sama (13, 17, 11, 19 jne)
+Jos kadulla ei ole numeroita, käytetään katuvektorin keskipistettä.
+Jos kadulla on vain yksi numero, ei interpoloida vaan käytetään katuvektorin keskipistettä, patsi silloin kun käyttäjä antaa juuri sen yhden numeron.**
+
 
 ### Katuja eri kaupungeissa
 **Haku "Kirkkokatu 2"**
