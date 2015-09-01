@@ -20,8 +20,11 @@ automaattisesti määränpääkenttään, johon Hanna kirjoittaa nopeasti "Salom
 2" ja painaa enteriä. Reittiopas hakee hänelle reitin suoraan, koska kadun nimi
 on ainutlaatuinen palvelun sisältämässä osoiteaineistossa.**
 
-**Jos osoite ei ole uniikki tai hakutermi ei suoraan täsmää osoitteeseen/paikkaan/pysäkinnimeen järjestelmä tekee haun lähimmällä vastaavalla ja ilmoittaa käyttäjälle ettei täysin vastaava löydy, sekä ilmoittaa muut lähimmät vastaavat** Reitin sivulla Hanna muuttaa
-kellonajan ja päivän oikeaksi.
+**Jos osoite ei ole uniikki tai hakutermi ei suoraan täsmää osoitteeseen/paikkaan/pysäkinnimeen järjestelmä tekee haun lähimmällä vastaavalla ja ilmoittaa käyttäjälle ettei täysin vastaava löydy, sekä ilmoittaa muut lähimmät vastaavat, ESIM:
+"Showing results for _heimtrainer_
+No results found for _heimtrnhmn_. Did you mean something else...**
+
+Reitin sivulla Hanna muuttaa kellonajan ja päivän oikeaksi.
 
 ### Lähiaikataulut
 Seuraavana päivänä, koulutuksen jälkeen, Hanna haluaa Salomonkatu 2:sta kotiinsa.
