@@ -62,15 +62,15 @@ Jos kadulla on vain yksi numero, ei interpoloida vaan käytetään katuvektorin 
 ### Katuja eri kaupungeissa
 **Haku "Kirkkokatu 2"**
 
-**A) Numero löytyy monesta kaupungista -> ei suorita hakua enteristä vaan antaa
-vaihtoehdot**
+**A) Numero löytyy monesta kaupungista** -> ei suorita hakua enteristä vaan antaa
+vaihtoehdot
 
 **-> Muutetaan kuten edellä, käytetään lähintä vastinetta ja ilmoitetaan käyttäjälle**
 
 **B) Numero on vain yhdessä kaupungissa, vaikka katu onkin monessa -> tekee haun**
 
-**Counterpoint: Nykyinen arpoo aina jonkin osoitteen oli se miten kaukaa haettu
-tahansa, joka pitää monella klikillä korjata. -> toteutetaan paremmalla käytettävyydellä**
+**Counterpoint:** Nykyinen arpoo aina jonkin osoitteen oli se miten kaukaa haettu
+tahansa, joka pitää monella klikillä korjata. **-> toteutetaan paremmalla käytettävyydellä**
 
 ### Monta rappua
 Eräänä päivänä Hanna tietää aikataulunsa tulevan olemaan erittäin kireä. Hän
@@ -147,7 +147,9 @@ haku tarkentuu oikeaan paikkaan.**
 
 
 # Käsittelemättömiä skenaarioita
-- **osoitteen kirjoitus ilman numeroa -> tarjoaa numeroita -> ehkä helpompi antaa käyttäjän kirjoittaa numeron**
+- **osoitteen kirjoitus ilman numeroa** -> tarjoaa numeroita 
+**-> kohdistaa haun kadun pieninpään olemassaolevaan numeroon, tai katuvektorin keskipisteeseen jos ei ole numeroita**
+
 - vanhat hakukohteet kaikilla laitteilla
 - Maaseutu
 
