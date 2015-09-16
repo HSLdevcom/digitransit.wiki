@@ -40,8 +40,8 @@ https://github.com/pelias
 
 - autocomplete
 - location bias
-- no typo / fuzzy suggestions (that I could find with Google)
-- very limited API docs (one unit test without explanations per endpoint)
+- partial fuzzy search
+- API docs at http://pelias.mapzen.com/
 
 https://github.com/gisgraphy/gisgraphy
 
