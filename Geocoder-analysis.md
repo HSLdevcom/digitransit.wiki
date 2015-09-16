@@ -22,11 +22,8 @@ https://github.com/kiselev-dv/gazetteer
 - last commit: September
 - commits: 515
 
-https://github.com/pelias/pelias
-
-- contributors: 7
-- last commit: June
-- commits: 41
+https://github.com/pelias
+- Multirepo project
 
 https://github.com/gisgraphy/gisgraphy
 
