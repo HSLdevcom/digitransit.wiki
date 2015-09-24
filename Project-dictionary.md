@@ -81,6 +81,10 @@ Terms also used in GTFS or OpenTripPlanner are marked.
         Reverse geocoding is determining the human readable textual form for coordinates, and is inherently ambiguous because places can have both addresses and names.
         </dd>
 
+    <dt>Park and Ride</dt>
+    <dd>Combination of public transport and car travel ("Liityntäpysäköinti")
+        </dd>
+
     <dt>Helsinki Regional Transport Authority HSL / Helsinki Region Transport HSL, HSL Helsingin seudun liikenne</dt>
     <dd>The public transportation agency in Helsinki region.
         </dd>
