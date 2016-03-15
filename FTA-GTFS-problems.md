@@ -7,6 +7,7 @@ Versio|Päiväys|Tekijä|Kommentit
 0.1|24.11.2015|Samuli Heljo|Ensimmäinen versio
 0.2|24.11.2015|Samuli Heljo|Hanneksen kommentit
 0.3|07.12.2015|Teemu Peltonen|Markdown ja Liikenneviraston kommentit
+0.4|15.03.2016|Teemu Peltonen|Kehityspaketin vaikutukset
 
 1 YLEISTÄ
 -----------
@@ -20,9 +21,10 @@ Agency_name tulee olla kirjoitettu suomen kielen sääntöjen mukaan. Nyt osa on
 
 3 STOPS.TXT
 ---------------
-###3.1	Stop_name kapiteeli [NOT OK]
+###3.1	Stop_name kapiteeli [OK]
 stop_name tulee olla kirjoitettu suomen kielen sääntöjen mukaan. Nyt osa on isoin kirjaimin.
 >Livi 12/2015: Korjataan Digiroadiin
+>Livi 03/2016: Digiroad korjattu
 
 ###3.2	Stop_url puuttuu [QUESTION]
 stop_url puuttuu, halutaanko tähän jotain?
@@ -70,6 +72,17 @@ nondr_8075783,"SALO HERMANNI",58.432233,20.142573
 ```
 >Livi 12/2015:  Selvitetään tietojen toimittajien kanssa. Waltti-tietojen hyödyntäminen ja VR:n datan siivoaminen korjaa suuren osan ongelmista.
 
+###3.8Stop_id ei pysyvä [WIP]
+Työt käynnissä stop_id:n prefixillä varustetuksi
+
+###3.9Stop_code lisäys [WIP]
+Työt käynnissä stop_code-kentän lisäämiseksi
+
+###3.10Stop_desc lisäys [WIP]
+Työt käynnissä stop_desc-kentän lisäämiseksi
+
+###3.11Pysäkkiduplikaatteja [WIP]
+Parannetana pysäkkien yhdistelyä
 4 ROUTES.TXT
 -------------------
 ###4.1 Route_url puuttuu [QUESTION]
@@ -128,15 +141,15 @@ Esim:
 Esim junien ja lentojen numerot. Yksittäisen vuoron tunnus tulisi olla trip_short_name –kentässä.
 >Livi 12/2015:  Selvitetään mahdollisuuksia.
 
-###4.7	Kauko- ja lähiliikenteen erottelu route_type parametrilla [NOT OK]
+###4.7	Kauko- ja lähiliikenteen erottelu route_type parametrilla [WIP]
 
 Lähiliikenteen bussit: 3
 Kaukoliikenteen bussit: 200
 
 Lisätiedot:
 https://support.google.com/transitpartners/answer/3520902?hl=en
->Livi 12/2015:  Työmääräarvio olemassa, onko vaara että joillakin tiedon hyödyntäjillä hajoaa jotakin?
-
+>Livi 12/2015: Työmääräarvio olemassa, onko vaara että joillakin tiedon hyödyntäjillä hajoaa jotakin?
+>Livi 03/2016: Työt aloitettu
 5	TRIPS.TXT
 --------------------
 ###5.2	Wheelchair_accessible puuttuu [NOT OK]
@@ -146,6 +159,9 @@ Wheelchair_accessible puuttuu.
 ###5.2	Bikes_allowed puuttuu [NOT OK]
 Bikes_allowed puuttuu.
 >Livi 12/2015:  Tarve tunnistettu, ei toistakseksi tapaa tuottaa tai kerätä. Varmistetaan läpimeno muista lähteistä.
+
+###5.3 trip_id ei pysyvä [WIP]
+Työt käynnissä trip_id:n muuttaminen prefixillä varustetuksi.
 
 6	STOP_TIMES.TXT
 -----------------------------
@@ -161,9 +177,10 @@ Voisiko kutsujoukkoliikenteen hoitaa pickup_typellä?
 Onko tarvetta ”no dropoff” –tyyliselle tilanteelle?
 >Livi 12/2015:  Kansainvälisissä junissa tarvetta
 
-###6.4	timepoint puuttuu [NOT OK]
+###6.4	timepoint puuttuu [WIP]
 Onko tietoa taatuista lähtöajoista?
 >Livi 12/2015:  Työmääräarvio tiedon tuomisesta GTFS:ään Vallu-liikenteen osalta olemassa.
+>Livi 03/2016: Työt aloitettu
 
 ###6.5	”Kolmiolennot” näkyy omituisesti [NOT OK]
 Esim. ay559. Tästä käyty mailikeskustelua helmikuussa.
@@ -187,13 +204,15 @@ Onko tarvetta?
 
 11	SHAPES.TXT
 -----------------------
-###11.1	Kaikille reiteille ei ole shapeja  [NOT OK]
+###11.1	Kaikille reiteille ei ole shapeja  [WIP]
 Onko mahdollista saada?
 >Livi 12/2015: Vallu-reittien shapeista työmääräarvio tulossa. Muuten tulee sitä mitä tietolähteestä tulee.
+>Livi 03/2016: Työt aloitettu
 
 ###11.2	Shapet ovat pysäkkiketjuja  [NOT OK]
 Onko mahdollista saada oikea geometria? Pysäkkiketjun toimittaminen ei hyödytä, sillä se voidaan generoida pysäkkiketjun perusteella.
->Livi 12/2015:  Alkuperäisen tietolähteen tiedot säilytetään, pyritään vaikuttamaan heihin.
+>Livi 12/2015: Alkuperäisen tietolähteen tiedot säilytetään, pyritään vaikuttamaan heihin.
+>Livi 03/2016: Tutkitaan mahdollisuutta tuottaa automaattisesti
 
 12	FREQUENCIES.TXT [OK]
 -------------------------------------
