@@ -8,6 +8,24 @@ Versio|Päiväys|Tekijä|Kommentit
 0.2|24.11.2015|Samuli Heljo|Hanneksen kommentit
 0.3|07.12.2015|Teemu Peltonen|Markdown ja Liikenneviraston kommentit
 0.4|15.03.2016|Teemu Peltonen|Kehityspaketin vaikutukset
+0.5|13.04.2016|Teemu Peltonen|Kehityspaketti päivitys
+
+**Käynnissä oleva kehitystyö, jonka odotetaan valmistuvan toukokuun 2016 aikana:**
+- agency_url ja agency_fare_url-kenttien lisäys
+- route_type uudelleenmäärittely junaliikenteen osalta
+- trip_id muuttaminen muotoon <aineistolähde>_<aineiston trip_id>
+  - Aineistolähteen trip_id siis säilytetään
+- stop_id muuttaminen muotoon <aineistolähde>_<aineiston stop_id>
+  - Aineistolähteen stop_id siis säilytetään
+- stop_code ja stop_desc-kenttien lisäys
+- Pysäkkien yhdistelyn parantaminen
+  - Digiroad-tunnusten parempi käsittely
+  - HSL-pysäkkien erityiskäsittely
+- timepoint-kentän lisäys VALLU-tiedolle
+- Tietojen karsiminen ja duplikaattien poisto datanlatauksessa sääntöjen perusteella
+- VALLU-aineiston linjausviivojen tuominen shapes.txt-tiedostoon
+  - Viivojen yksinkertaistaminen.
+
 
 1 YLEISTÄ
 -----------
@@ -23,8 +41,8 @@ Agency_name tulee olla kirjoitettu suomen kielen sääntöjen mukaan. Nyt osa on
 ---------------
 ###3.1	Stop_name kapiteeli [OK]
 stop_name tulee olla kirjoitettu suomen kielen sääntöjen mukaan. Nyt osa on isoin kirjaimin.
->Livi 12/2015: Korjataan Digiroadiin
->Livi 03/2016: Digiroad korjattu
+> - Livi 12/2015: Korjataan Digiroadiin
+> - Livi 03/2016: Digiroad korjattu
 
 ###3.2	Stop_url puuttuu [QUESTION]
 stop_url puuttuu, halutaanko tähän jotain?
@@ -72,17 +90,18 @@ nondr_8075783,"SALO HERMANNI",58.432233,20.142573
 ```
 >Livi 12/2015:  Selvitetään tietojen toimittajien kanssa. Waltti-tietojen hyödyntäminen ja VR:n datan siivoaminen korjaa suuren osan ongelmista.
 
-###3.8Stop_id ei pysyvä [WIP]
+###3.8 Stop_id ei pysyvä [WIP]
 Työt käynnissä stop_id:n prefixillä varustetuksi
 
-###3.9Stop_code lisäys [WIP]
+###3.9 Stop_code lisäys [WIP]
 Työt käynnissä stop_code-kentän lisäämiseksi
 
-###3.10Stop_desc lisäys [WIP]
+###3.10 Stop_desc lisäys [WIP]
 Työt käynnissä stop_desc-kentän lisäämiseksi
 
-###3.11Pysäkkiduplikaatteja [WIP]
-Parannetana pysäkkien yhdistelyä
+###3.11 Pysäkkiduplikaatteja [WIP]
+Parannetaan pysäkkien yhdistelyä
+
 4 ROUTES.TXT
 -------------------
 ###4.1 Route_url puuttuu [QUESTION]
@@ -148,8 +167,8 @@ Kaukoliikenteen bussit: 200
 
 Lisätiedot:
 https://support.google.com/transitpartners/answer/3520902?hl=en
->Livi 12/2015: Työmääräarvio olemassa, onko vaara että joillakin tiedon hyödyntäjillä hajoaa jotakin?
->Livi 03/2016: Työt aloitettu
+>- Livi 12/2015: Työmääräarvio olemassa, onko vaara että joillakin tiedon hyödyntäjillä hajoaa jotakin?
+>- Livi 03/2016: Työt aloitettu
 5	TRIPS.TXT
 --------------------
 ###5.2	Wheelchair_accessible puuttuu [NOT OK]
@@ -179,8 +198,8 @@ Onko tarvetta ”no dropoff” –tyyliselle tilanteelle?
 
 ###6.4	timepoint puuttuu [WIP]
 Onko tietoa taatuista lähtöajoista?
->Livi 12/2015:  Työmääräarvio tiedon tuomisesta GTFS:ään Vallu-liikenteen osalta olemassa.
->Livi 03/2016: Työt aloitettu
+>- Livi 12/2015:  Työmääräarvio tiedon tuomisesta GTFS:ään Vallu-liikenteen osalta olemassa.
+>- Livi 03/2016: Työt aloitettu
 
 ###6.5	”Kolmiolennot” näkyy omituisesti [NOT OK]
 Esim. ay559. Tästä käyty mailikeskustelua helmikuussa.
@@ -206,8 +225,8 @@ Onko tarvetta?
 -----------------------
 ###11.1	Kaikille reiteille ei ole shapeja  [WIP]
 Onko mahdollista saada?
->Livi 12/2015: Vallu-reittien shapeista työmääräarvio tulossa. Muuten tulee sitä mitä tietolähteestä tulee.
->Livi 03/2016: Työt aloitettu
+>- Livi 12/2015: Vallu-reittien shapeista työmääräarvio tulossa. Muuten tulee sitä mitä tietolähteestä tulee.
+>- Livi 03/2016: Työt aloitettu
 
 ###11.2	Shapet ovat pysäkkiketjuja  [NOT OK]
 Onko mahdollista saada oikea geometria? Pysäkkiketjun toimittaminen ei hyödytä, sillä se voidaan generoida pysäkkiketjun perusteella.
