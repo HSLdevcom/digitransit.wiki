@@ -65,7 +65,9 @@ If all goes well you get a message like following:
 
 Now you should have a jar-file at:
 
-```target\otp-x.x.x.-SNAPSHOT-shaded.jar```
+```
+target\otp-x.x.x.-SNAPSHOT-shaded.jar
+```
 
 ## Building graphs and running OTP
 
@@ -96,11 +98,15 @@ As a Java program OTP is run under JVM. It´s worth creating `graphs`-directory 
 
 This will build a routing graph in the directory `example_dir`
 
-```java -jar -Xmx8G target\otp-x.x.x-SNAPSHOT-shaded.jar --build .\graphs\example_dir```
+```
+java -jar -Xmx8G target\otp-x.x.x-SNAPSHOT-shaded.jar --build .\graphs\example_dir
+```
 
 Running the newly built graph in OTP:
 
-```java -jar target\otp-x.x.x-SNAPSHOT-shaded.jar -server --port 8082 --securePort 8083 --basePath ./ --graphs ./graphs --router example_dir```
+```
+java -jar target\otp-x.x.x-SNAPSHOT-shaded.jar -server --port 8082 --securePort 8083 --basePath ./ --graphs ./graphs --router example_dir
+```
 
 
 ### Creating a local routing graph for a small area
