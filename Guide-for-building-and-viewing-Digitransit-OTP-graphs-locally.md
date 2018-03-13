@@ -69,13 +69,15 @@ Now you should have a jar-file at:
 
 ## Building graphs and running OTP
 
+For more detailed but not Digitransit specific instructions, check official OpenTripPlanner [documentation][6].
+
 ##### Get some data for graph building
 
 You will need some routing data:
-* GTFS data to build a transit network.
+* Digitransit GTFS data to build a transit network.
 * OpenStreetMap data to build a road network for walking, cycling, and driving. (XML- or PBF-format, PBF is faster)
 
-Get daily Digitransit GTFS-files(zip files), OSM PBF-file, pre-built routing graphs and OTP config-files. 
+Get daily Digitransit GTFS-files(zip files), OSM PBF-file, pre-built routing graphs and OTP config files. 
 
 For Finland:
 https://api.digitransit.fi/routing-data/v2/finland
@@ -105,11 +107,11 @@ Running the newly built graph in OTP:
 
 For analysis and debuggin purposes it is useful sometimes to build the graph only for a smaller selected area.
 
-Download OSM PBF data for the same geographic region as your GTFS feed. 
+Download OSM PBF data of the smaller are you want to build graph for. Make sure that the GTFS-data you have covers your area. 
 
-Several tools to extract OSM data exist. For example [JOSM][7] provides a useful interface for selecting the area you wish to download, and instant visualization of all the data you have downloaded. You can also save the data to .osm file (JOSM file format) for further processing. But because it employs the main API, it is not intended for downloading large quantities of data.
+There are several tools to extract OSM data. For example [JOSM][7] provides a useful interface for selecting the area you wish to download, and instant visualization of all the data you have downloaded. You can also save the data to .osm file (JOSM file format) for further processing. But because it employs the main OSM API, it is not intended for downloading large quantities of data.
 
-After extracting your OSM data for a the smaller area place in your working directory.
+After extracting your OSM data for a the smaller area place it in your working directory.
 
 With smaller area you can run the OTP in memory. Following command builds the graph in memory in `example_dir` and starts OTP at port 8082.
 ``` 
