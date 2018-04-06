@@ -127,7 +127,12 @@ You can now access the running OTP instance with your web browser at http://loca
 
 Zoom to your cropped area. You can use the interface to test routing between destinations. To see and debug the routing graph network, activate the "Traversal permissions" layer on the top right map layers menu.
 
- 
+### Running OpenTripPlanner debug visualization tool
+OpenTripPlanner integrated debug visualization tool can be run with `--visualize` flag, eg.
+``` 
+java -jar -Xmx8G target\otp-x.x.x-SNAPSHOT-shaded.jar --visualize --build .\graphs\example_dir --inMemory
+```
+
 [1]: http://docs.opentripplanner.org/en/latest/ 
 [2]: http://docs.opentripplanner.org/en/latest/Getting-OTP/#building-from-source
 [3]: https://maven.apache.org/guides/getting-started/windows-prerequisites.html
