@@ -125,7 +125,7 @@ java -jar -Xmx8G target\otp-x.x.x-SNAPSHOT-shaded.jar --build .\graphs\example_d
 ```
 You can now access the running OTP instance with your web browser at http://localhost:8082 
 
-Zoom to your cropped area. You can use the interface to test routing between destinations. To see and debug the routing graph network, activate the "Traversal permissions" layer on the top right map layers menu.
+Zoom to your cropped area. You can use the interface to test routing between destinations. To see and debug the routing graph network of your local instance, activate the debug layers in your browser with `http://localhost:8082/?debug_layers=true`. You can now access "Traversal permissions", "Wheelchair access" and "Bike safety" layers on the top right map layers menu.
 
 ### Running OpenTripPlanner debug visualization tool
 OpenTripPlanner integrated debug visualization tool can be run with `--visualize` flag, eg.
