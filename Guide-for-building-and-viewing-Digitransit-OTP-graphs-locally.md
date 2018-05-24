@@ -105,7 +105,7 @@ java -jar -Xmx8G target\otp-x.x.x-SNAPSHOT-shaded.jar --build .\graphs\example_d
 Running the newly built graph in OTP:
 
 ```
-java -jar target\otp-x.x.x-SNAPSHOT-shaded.jar -server --port 8082 --securePort 8083 --basePath ./ --graphs ./graphs --router example_dir
+java -jar target\otp-x.x.x-SNAPSHOT-shaded.jar --server --port 8082 --securePort 8083 --basePath ./ --graphs ./graphs --router example_dir
 ```
 
 
