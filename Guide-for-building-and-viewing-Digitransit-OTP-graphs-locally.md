@@ -26,6 +26,10 @@ On Debian and Ubuntu:
 
 ```sudo apt-get install openjdk-8-jdk maven git ```
 
+Note! Make sure you're using Java 8 with:
+
+```sudo update-alternatives --config java```
+
 ##### Windows
 
 Follow instructions for installing [Git][5], [Java Development Kit 8][4] and [Maven][3] on Windows.
