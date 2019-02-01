@@ -103,13 +103,13 @@ As a Java program OTP is run under JVM. It´s worth creating `graphs`-directory 
 This will build a routing graph in the directory `example_dir`
 
 ```
-java -jar -Xmx8G target\otp-x.x.x-SNAPSHOT-shaded.jar --build .\graphs\example_dir
+java -jar -Xmx8G target/otp-x.x.x-SNAPSHOT-shaded.jar --build ./graphs/example_dir
 ```
 
 Running the newly built graph in OTP:
 
 ```
-java -jar target\otp-x.x.x-SNAPSHOT-shaded.jar --server --port 8082 --securePort 8083 --basePath ./ --graphs ./graphs --router example_dir
+java -jar target/otp-x.x.x-SNAPSHOT-shaded.jar --server --port 8082 --securePort 8083 --basePath ./ --graphs ./graphs --router example_dir
 ```
 
 
@@ -125,7 +125,7 @@ After extracting your OSM data for a the smaller area place it in your working d
 
 With smaller area you can run the OTP in memory. Following command builds the graph in memory in `example_dir` and starts OTP at port 8082.
 ``` 
-java -jar -Xmx8G target\otp-x.x.x-SNAPSHOT-shaded.jar --build .\graphs\example_dir --inMemory --port 8082
+java -jar -Xmx8G target/otp-x.x.x-SNAPSHOT-shaded.jar --build ./graphs/example_dir --inMemory --port 8082
 ```
 You can now access the running OTP instance with your web browser at http://localhost:8082 
 
@@ -134,7 +134,7 @@ Zoom to your cropped area. You can use the interface to test routing between des
 ### Running OpenTripPlanner debug visualization tool
 OpenTripPlanner integrated debug visualization tool can be run with `--visualize` flag, eg.
 ``` 
-java -jar -Xmx8G target\otp-x.x.x-SNAPSHOT-shaded.jar --visualize --build .\graphs\example_dir --inMemory
+java -jar -Xmx8G target/otp-x.x.x-SNAPSHOT-shaded.jar --visualize --build ./graphs/example_dir --inMemory
 ```
 
 [1]: http://docs.opentripplanner.org/en/latest/ 
