@@ -70,7 +70,7 @@ If all goes well you get a message like following:
 Now you should have a jar-file at:
 
 ```
-target\otp-x.x.x.-SNAPSHOT-shaded.jar
+target/otp-x.x.x.-SNAPSHOT-shaded.jar
 ```
 
 ## Building graphs and running OTP
