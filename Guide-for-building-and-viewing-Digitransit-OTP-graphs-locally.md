@@ -37,7 +37,7 @@ Once you have these packages installed, create and/or switch to the directory wh
 ``` 
 mkdir git
 cd git
-git clone git@github.com:HSLdevcom/digitransit.git
+git clone git@github.com/HSLdevcom/OpenTripPlanner.git
 ```
 Then change to the newly cloned OpenTripPlanner repository directory and start a build:
 ``` 
